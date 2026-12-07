@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');</script>
+<title>Udendørs træning om vinteren | Vinnie Davida Søndergaard</title>
+<link rel="canonical" href="https://vinnie-davida-sondergaard.dk/workout/udendoers-traening-om-vinteren/">
+<meta name="description" content="Sådan træner du udenfor i kulde, regn og mørke: påklædning, opvarmning og gode råd til vintertræning på bryggen i København.">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="../../assets/images/source/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/images/source/favicon.png">
+<meta name="theme-color" content="#080d12">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vinnie Davida Søndergaard">
+<meta property="og:locale" content="da_DK">
+<meta property="og:title" content="Udendørs træning om vinteren | Vinnie Davida Søndergaard">
+<meta property="og:description" content="Sådan træner du udenfor i kulde, regn og mørke: påklædning, opvarmning og gode råd til vintertræning på bryggen i København.">
+<meta property="og:url" content="https://vinnie-davida-sondergaard.dk/workout/udendoers-traening-om-vinteren/">
+<meta property="og:image" content="https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Udendørs træning om vinteren | Vinnie Davida Søndergaard">
+<meta name="twitter:description" content="Sådan træner du udenfor i kulde, regn og mørke: påklædning, opvarmning og gode råd til vintertræning på bryggen i København.">
+<meta name="twitter:image" content="https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg">
+<!-- Preload the hero photo (a CSS background, otherwise discovered late) — the LCP element. -->
+<link rel="preload" as="image" href="../../assets/images/source/split-trx.webp" fetchpriority="high">
+<!-- Self-hosted variable fonts (see @font-face in tokens.css). -->
+<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/oswald-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/worksans-latin.woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<style>
+  /* Workout tone: bold, dark, energetic, punchy */
+  body { background: var(--c-near-black); color: #e9ece6; }
+  h1, h2, h3 { color: #fff; text-transform: uppercase; letter-spacing: .01em; }
+
+  .hero { position: relative; min-height: 64vh; display: flex; align-items: flex-end;
+    background: url('../../assets/images/source/split-trx.webp') center/cover; }
+  .hero::after { content:""; position:absolute; inset:0;
+    background: linear-gradient(180deg, rgba(8,13,18,.6) 0%, rgba(8,13,18,.45) 40%, rgba(8,13,18,.95) 100%); }
+  .hero .wrap { position: relative; z-index: 1; padding-bottom: 56px; padding-top: 120px; }
+  .hero h1 { font-size: clamp(40px, 7.5vw, 88px); font-weight: 700; line-height: .95; margin-bottom: 20px; }
+  .hero p { font-size: 19px; max-width: 52ch; color: #d4d8d0; margin-bottom: 0; }
+  .crumbs { font-size: 14px; color: #c3c9bd; margin-bottom: 18px; }
+  .crumbs a { color: var(--c-sage); }
+  .crumbs span[aria-hidden] { margin: 0 6px; }
+
+  /* Guide body */
+  .guide .wrap { max-width: 760px; }
+  .guide h2 { font-size: clamp(26px,3.6vw,40px); margin: 56px 0 18px; }
+  .guide h2:first-child { margin-top: 0; }
+  .guide h3 { font-size: 22px; margin: 30px 0 10px; color: var(--c-sage); }
+  .guide p, .guide li { font-size: 18px; color: #c3c9bd; }
+  .guide ul { padding-left: 1.2em; }
+  .guide li { margin-bottom: 10px; }
+  .guide strong { color: #fff; }
+  .guide a, .faq a, .related a { color: var(--c-sage); }
+  .guide figure { margin: 40px 0; border-radius: 8px; overflow: hidden; border: 1px solid #1c252c; background: #11181f; }
+  .guide figure img { width: 100%; height: auto; }
+
+  /* FAQ — native <details>, keyboard-accessible without JS */
+  .faq { background: #11181f; }
+  .faq .wrap { max-width: 760px; }
+  .faq h2 { font-size: clamp(26px,3.6vw,40px); margin-bottom: 26px; }
+  .faq details { border-bottom: 1px solid #2c3f46; padding: 18px 0; }
+  .faq summary { cursor: pointer; font-family: var(--font-head); font-size: 20px; color: #fff; }
+  .faq details p { color: #c3c9bd; font-size: 17px; margin: 12px 0 0; }
+
+  .cta { text-align: center; }
+  .cta h2 { font-size: clamp(30px,5vw,52px); }
+  .cta p { color:#c3c9bd; max-width: 50ch; margin: 0 auto 30px; font-size: 17px; }
+  .cta .btns { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+
+  .related { border-top: 1px solid #1c252c; }
+  .related .wrap { max-width: 760px; }
+  .related h2 { font-size: 24px; }
+  .related ul { padding-left: 1.2em; color: #c3c9bd; }
+  .related li { margin-bottom: 8px; }
+
+  /* Workout tone: dark, bold top-nav over the hero; near-black footer */
+  .site-nav { --nav-bg: rgba(8,13,18,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
+  .site-footer { --foot-bg: var(--c-near-black); --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #1c252c; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/udendoers-traening-om-vinteren/#webpage",
+      "url": "https://vinnie-davida-sondergaard.dk/workout/udendoers-traening-om-vinteren/",
+      "name": "Udendørs træning om vinteren | Vinnie Davida Søndergaard",
+      "description": "Sådan træner du udenfor i kulde, regn og mørke: påklædning, opvarmning og gode råd til vintertræning på bryggen i København.",
+      "isPartOf": {
+        "@id": "https://vinnie-davida-sondergaard.dk/#website"
+      },
+      "inLanguage": "da-DK",
+      "about": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx"
+      },
+      "author": {
+        "@id": "https://vinnie-davida-sondergaard.dk/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/udendoers-traening-om-vinteren/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/udendoers-traening-om-vinteren/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forside",
+          "item": "https://vinnie-davida-sondergaard.dk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Workout",
+          "item": "https://vinnie-davida-sondergaard.dk/workout/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Udendørs træning om vinteren"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/udendoers-traening-om-vinteren/#faq",
+      "isPartOf": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/udendoers-traening-om-vinteren/#webpage"
+      },
+      "inLanguage": "da-DK",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Kan man træne udenfor, når det er koldt?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Ja. Med tøj i lag, en grundig opvarmning og korte pauser kan de fleste træne udenfor hele vinteren. Lyt til din krop, og tal med din læge, hvis du har en sygdom eller skade, som kulden kan påvirke."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvad skal jeg have på til TRX om vinteren?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tøj i lag: en svedtransporterende trøje inderst, et varmt mellemlag og en vind- og vandafvisende jakke yderst. Tag tynde handsker med greb til TRX-håndtagene, en hue og sko med en sål, der griber på en våd brygge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvad gør jeg, når det regner?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tag en vandafvisende jakke på, og pak en tør trøje og tørre sokker til bagefter. Våde håndtag kan være glatte, så handsker med greb hjælper. Er du i tvivl om en bestemt dag, så skriv til mig på vinnie@davida-sondergaard.dk."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvornår træner holdene?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Holdene træner mandag kl. 06:30, onsdag kl. 17:00 og lørdag kl. 09:00. Hver træning varer 60 minutter, og der er maks 12 pladser på hvert hold. Se ledige pladser og tilmeld dig på workout-siden."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- Umami analytics (self-hosted, cookieless — stores nothing on the visitor's
+     device, so it runs without consent and is unaffected by the cookie banner). -->
+<!-- Umami analytics: production-hostname guard — local dev (localhost/127.0.0.1/preview domains) never reports to the vinnie-davida-sondergaard.dk production site. -->
+<script>
+(function(){var H="vinnie-davida-sondergaard.dk",d=document;if(location.hostname===H||location.hostname==="www."+H){var s=d.createElement("script");s.src="https://umami.robert-jensen.dk/script.js";s.defer=true;s.dataset.websiteId="a69e5bab-fe9e-46c9-9f9f-39545f3791a4";s.dataset.performance="true";d.head.appendChild(s);}})();
+</script>
+</head>
+<body class="focus-workout">
+  <!-- CANONICAL SHARED TOP-NAV (sub-sites) — see .site-nav in tokens.css. -->
+  <nav class="site-nav">
+    <a class="brand" href="../../" aria-label="Vinnie Davida Søndergaard — forside">
+      <img src="../../assets/images/logo-wordmark.png" alt="Vinnie Davida Søndergaard" width="95" height="30" fetchpriority="high">
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Åbn menu" aria-expanded="false" aria-controls="primary-nav">
+      <span class="bars" aria-hidden="true"></span>
+    </button>
+    <div class="nav-links" id="primary-nav">
+      <a href="../../">Forside</a>
+      <a href="../../klinik/">Klinik</a>
+      <a href="../../workout/" class="is-current">Workout</a>
+      <a href="../../people-performance/">People &amp; Performance</a>
+      <a href="../../om/">Om</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Brødkrumme">
+        <a href="../../">Forside</a><span aria-hidden="true">›</span><a href="../">Workout</a><span aria-hidden="true">›</span><span aria-current="page">Træning om vinteren</span>
+      </nav>
+      <span class="kicker">Guide</span>
+      <h1>Udendørs træning om vinteren</h1>
+      <p>Kulde, regn og mørke er ingen grund til at stoppe. Her er mine bedste råd til at træne udenfor i den kolde tid — på bryggen ved vandet i København.</p>
+    </div>
+  </header>
+
+  <main>
+  <article class="section guide">
+    <div class="wrap">
+      <h2>Hvorfor træne udenfor, når det er koldt?</h2>
+      <p>Når dagene bliver korte, er det fristende at blive inde. Men for mig er vinteren præcis den tid, hvor udendørs træning giver mest. Du får dagslys i en årstid, hvor de fleste af os får for lidt af det. Du får frisk luft, og du går fra træningen med mere energi og bedre humør, end du kom med.</p>
+      <p>Jeg kalder det at <strong>investere i din styrke og dit immunforsvar</strong>. Det er min tilgang: Du passer på din krop hele året, ikke kun når solen skinner. Og der er noget særligt ved at stå sammen med et hold i den kolde luft og mærke, at kroppen bliver varm indefra. Vi træner styrke, puls, balance og teknik i 60 minutter, og vi slutter med afspænding.</p>
+
+      <figure>
+        <img src="../../assets/images/workout-udendoers-1.webp"
+             srcset="../../assets/images/workout-udendoers-1-760.webp 760w,
+                     ../../assets/images/workout-udendoers-1.webp 1500w"
+             sizes="(max-width: 808px) calc(100vw - 40px), 760px"
+             alt="Hold i gang med TRX-træning under åben himmel på bryggen ved vandet i København" loading="lazy" width="1500" height="844">
+      </figure>
+
+      <h2>Hvad skal du have på?</h2>
+      <p>Det vigtigste råd er <strong>lag på lag</strong>. Du bliver varm hurtigere, end du tror, og så skal du kunne tage noget af — og hurtigt tage det på igen.</p>
+      <ul>
+        <li><strong>Inderst:</strong> en tætsiddende trøje i uld eller et syntetisk materiale, der leder sveden væk fra huden. Undgå bomuld, der bliver vådt og koldt.</li>
+        <li><strong>Mellemlag:</strong> en let fleece eller en tynd uldtrøje, der holder på varmen.</li>
+        <li><strong>Yderst:</strong> en vind- og vandafvisende jakke, som du kan tage af, når pulsen kommer op.</li>
+        <li><strong>Handsker:</strong> tynde handsker med greb, så du kan holde godt fast i TRX-håndtagene. Tykke luffer gør det svært at holde et sikkert greb.</li>
+        <li><strong>Hue eller pandebånd:</strong> holder ørerne varme, når vinden kommer ind fra vandet.</li>
+        <li><strong>Sko med godt greb:</strong> bryggen kan være våd og glat om vinteren. Vælg en sål, der griber, også på vådt træ.</li>
+      </ul>
+      <!-- TODO(vinnie): bekræft at TRX-udstyret stilles til rådighed, og om der er et sted at lægge tasker og ekstra tøj under træningen -->
+      <p>Pak en tør trøje og en ekstra jakke i tasken til efter træningen. Det gør en stor forskel.</p>
+
+      <h2>Opvarmning: kom varm ind i træningen</h2>
+      <p>Om vinteren er opvarmningen ekstra vigtig. Kolde muskler og led har brug for et par minutter mere, før vi tager fat på styrke og puls. Vi starter roligt med bevægelse i hele kroppen og bygger op derfra.</p>
+      <p>Mit råd: Kom et par minutter før, og hold dig i bevægelse, mens holdet samles. Gå lidt rundt, lav armsving, eller hop let på stedet. Tag først yderjakken af, når du er godt i gang. Mellem øvelserne holder vi pauserne korte, så varmen bliver i kroppen. Er du ny med stropperne, kan du læse <a href="../hvad-er-trx/">hvad TRX er</a> og se <a href="../trx-oevelser/">de TRX-øvelser, vi bruger</a>.</p>
+
+      <h2>Træning i regn, blæst og mørke</h2>
+      <p>Regn og blæst er en del af at træne udenfor i Danmark. Med det rigtige tøj er det sjældent så slemt, som det ser ud fra vinduet.</p>
+      <!-- TODO(vinnie): beskriv om holdene kører hele året og i al slags vejr, og hvad der sker ved storm, isglat brygge eller aflysning (og hvordan deltagerne får besked) -->
+      <h3>I regn</h3>
+      <p>Tag en vandafvisende jakke på, og pak tørre sokker og en tør trøje. Våde håndtag kan være glatte, så her hjælper handsker med greb.</p>
+      <h3>I blæst</h3>
+      <p>Ved vandet føles vinden ofte koldere, end termometeret viser. En vindtæt jakke og en hue holder dig varm, indtil pulsen er oppe.</p>
+      <h3>I mørke</h3>
+      <p>Mandagsholdet kl. 06:30 starter i mørke i vintermånederne. Tag tøj med refleks på, eller sæt en lille lygte på jakken, så du er synlig på vej til og fra træningen — især hvis du cykler eller løber derhen.</p>
+
+      <figure>
+        <img src="../../assets/images/workout-udendoers-3.webp"
+             srcset="../../assets/images/workout-udendoers-3-760.webp 760w,
+                     ../../assets/images/workout-udendoers-3.webp 1500w"
+             sizes="(max-width: 808px) calc(100vw - 40px), 760px"
+             alt="Deltagere træner udendørs med TRX ved havnen" loading="lazy" width="1500" height="844">
+      </figure>
+
+      <h2>Efter træningen</h2>
+      <p>Når vi slutter med afspænding, falder pulsen, og kroppen køler hurtigt af. Tag den tørre trøje og jakken på med det samme. Drik vand — du sveder også om vinteren, selvom du ikke mærker det på samme måde. Og så er der kun at nyde følelsen af at have startet dagen, eller sluttet den, med en time under åben himmel.</p>
+      <p>Har du brug for at løsne op i kroppen efter en hård periode, tilbyder jeg også <a href="../../klinik/">fysiurgisk massage i min klinik</a>.</p>
+    </div>
+  </article>
+
+  <section class="section faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <h2 id="faq-title">Ofte stillede spørgsmål</h2>
+      <details>
+        <summary>Kan man træne udenfor, når det er koldt?</summary>
+        <p>Ja. Med tøj i lag, en grundig opvarmning og korte pauser kan de fleste træne udenfor hele vinteren. Lyt til din krop, og tal med din læge, hvis du har en sygdom eller skade, som kulden kan påvirke.</p>
+      </details>
+      <details>
+        <summary>Hvad skal jeg have på til TRX om vinteren?</summary>
+        <p>Tøj i lag: en svedtransporterende trøje inderst, et varmt mellemlag og en vind- og vandafvisende jakke yderst. Tag tynde handsker med greb til TRX-håndtagene, en hue og sko med en sål, der griber på en våd brygge.</p>
+      </details>
+      <details>
+        <summary>Hvad gør jeg, når det regner?</summary>
+        <p>Tag en vandafvisende jakke på, og pak en tør trøje og tørre sokker til bagefter. Våde håndtag kan være glatte, så handsker med greb hjælper. Er du i tvivl om en bestemt dag, så skriv til mig på <a href="mailto:vinnie@davida-sondergaard.dk">vinnie@davida-sondergaard.dk</a>.</p>
+        <!-- TODO(vinnie): erstat med den faktiske politik for dårligt vejr / aflysning -->
+      </details>
+      <details>
+        <summary>Hvornår træner holdene?</summary>
+        <p>Holdene træner mandag kl. 06:30, onsdag kl. 17:00 og lørdag kl. 09:00. Hver træning varer 60 minutter, og der er maks 12 pladser på hvert hold. Se ledige pladser og tilmeld dig på <a href="../#signup">workout-siden</a>.</p>
+        <!-- TODO(vinnie): bekræft om tiderne er de samme hele vinteren -->
+      </details>
+    </div>
+  </section>
+
+  <section class="section cta">
+    <div class="wrap">
+      <h2>Klar til en vinter under åben himmel?</h2>
+      <p>Der er kun 12 pladser på hvert hold. Vælg dit hold, og kom med på bryggen. Et klippekort kan også gives som gave — til en, der fortjener en stærk start på året.</p>
+      <div class="btns">
+        <a class="btn" href="../#signup">Tilmeld dig et hold</a>
+        <a class="btn ghost" href="../klippekort-og-abonnement/">Klippekort og abonnement</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section related" aria-labelledby="related-title">
+    <div class="wrap">
+      <h2 id="related-title">Læs også</h2>
+      <ul>
+        <li><a href="../hvad-er-trx/">Hvad er TRX?</a></li>
+        <li><a href="../trx-for-begyndere/">TRX for begyndere</a></li>
+        <li><a href="../trx-oevelser/">TRX-øvelser</a></li>
+        <li><a href="../klippekort-og-abonnement/">Klippekort og abonnement</a></li>
+      </ul>
+    </div>
+  </section>
+  </main>
+
+  <!-- CANONICAL SHARED FOOTER — identical across all pages (see tokens.css). -->
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <div>
+        <p class="foot-brand">Vinnie Davida Søndergaard</p>
+        <p>Jeg er drevet af at udvikle og optimere mennesker — klinik, udendørs træning og People &amp; Performance.</p>
+      </div>
+      <div>
+        <h2 class="foot-head">Kontakt</h2>
+        <p><a href="tel:+4525616000">+45 25 61 60 00</a></p>
+        <p><a href="mailto:vinnie@davida-sondergaard.dk">vinnie@davida-sondergaard.dk</a></p>
+        <p>Vejlegade 12, kld. th.<br>2100 København Ø</p>
+        <p>CVR 30259939</p>
+      </div>
+      <div>
+        <h2 class="foot-head">Følg med</h2>
+        <div class="social">
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Vinnie%20Davida%20S%C3%B8ndergaard" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/lifepoweredthroughinside" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/vinnie_davida_sondergaard" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <div class="foot-legal">
+        <a href="../../privatlivspolitik.html">Privatlivspolitik</a>
+        <a href="../../cookie-politik.html">Cookie-politik</a>
+      </div>
+      © <span id="year">2026</span> Vinnie Davida Søndergaard · CVR 30259939
+      <span class="foot-credit">Bygget af <a href="https://www.12f.dk/" target="_blank" rel="noopener">12F</a></span>
+    </div>
+  </footer>
+  <script src="../../assets/js/nav.js" defer></script>
+  <script src="../../assets/js/reveal.js" defer></script>
+  <script src="../../assets/js/cookie.js" data-path-prefix="../../" defer></script>
+</body>
+</html>
