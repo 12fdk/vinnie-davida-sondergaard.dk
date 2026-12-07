@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');</script>
+<title>Klippekort og abonnement til træning | Vinnie Davida Søndergaard</title>
+<link rel="canonical" href="https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/">
+<meta name="description" content="Klippekort eller abonnement til udendørs TRX ved vandet i København? Se forskellen, hvem det passer til, og giv et klippekort i gave.">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="../../assets/images/source/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/images/source/favicon.png">
+<meta name="theme-color" content="#080d12">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Vinnie Davida Søndergaard">
+<meta property="og:locale" content="da_DK">
+<meta property="og:title" content="Klippekort og abonnement til træning | Vinnie Davida Søndergaard">
+<meta property="og:description" content="Klippekort eller abonnement til udendørs TRX ved vandet i København? Se forskellen, hvem det passer til, og giv et klippekort i gave.">
+<meta property="og:url" content="https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/">
+<meta property="og:image" content="https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Klippekort og abonnement til træning | Vinnie Davida Søndergaard">
+<meta name="twitter:description" content="Klippekort eller abonnement til udendørs TRX ved vandet i København? Se forskellen, hvem det passer til, og giv et klippekort i gave.">
+<meta name="twitter:image" content="https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg">
+<!-- Self-hosted variable fonts (see @font-face in tokens.css). -->
+<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/oswald-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/worksans-latin.woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<style>
+  /* Workout tone: bold, dark, energetic, punchy */
+  body { background: var(--c-near-black); color: #e9ece6; }
+  h1, h2, h3 { color: #fff; text-transform: uppercase; letter-spacing: .01em; }
+  a { color: var(--c-sage); }
+
+  .hero { padding: 150px 0 64px; background: linear-gradient(180deg, #11181f 0%, var(--c-near-black) 100%); }
+  .crumbs { font-size: 14px; color: #8f978c; margin-bottom: 22px; }
+  .crumbs a { color: #c3c9bd; }
+  .hero h1 { font-size: clamp(40px, 7vw, 80px); font-weight: 700; line-height: .95; margin-bottom: 20px; }
+  .hero p { font-size: 19px; max-width: 56ch; color: #d4d8d0; margin-bottom: 30px; }
+  .hero .actions { display: flex; flex-wrap: wrap; gap: 14px; }
+
+  .prose { max-width: 760px; }
+  .prose h2 { font-size: clamp(26px,3.6vw,40px); margin-bottom: 18px; }
+  .prose p, .prose li { font-size: 17px; color: #c3c9bd; }
+  .prose p + p { margin-top: 14px; }
+  .prose ul { padding-left: 1.2em; margin-top: 12px; }
+
+  /* Two options side by side */
+  .compare { display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); margin-top: 34px; }
+  .option { border: 1px solid #2c3f46; border-radius: 8px; padding: 28px; background: #11181f; }
+  .option h3 { font-size: clamp(22px,3vw,32px); margin-bottom: 6px; }
+  .option .tag { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .12em;
+    font-size: 13px; color: var(--c-sage); margin-bottom: 16px; display: block; }
+  .option dl { display: grid; gap: 12px; margin: 0; }
+  .option dt { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .08em; font-size: 13px; color: #fff; }
+  .option dd { margin: 2px 0 0; color: #c3c9bd; font-size: 16px; }
+  @media (max-width: 760px){ .compare { grid-template-columns: 1fr; } }
+
+  .gift { background: #11181f; }
+  .gift .wrap { display: grid; gap: 40px; grid-template-columns: 1.1fr 1fr; align-items: center; }
+  .gift figure { margin: 0; border-radius: 8px; overflow: hidden; border: 1px solid #1c252c; }
+  .gift img { width: 100%; height: auto; display: block; }
+  @media (max-width: 860px){ .gift .wrap { grid-template-columns: 1fr; } }
+
+  .faq details { border-bottom: 1px solid #2c3f46; padding: 18px 0; }
+  .faq summary { cursor: pointer; font-family: var(--font-head); font-size: 19px; color: #fff; }
+  .faq details p { margin-top: 10px; }
+
+  .cta { text-align: center; }
+  .cta h2 { font-size: clamp(30px,5vw,52px); }
+  .cta p { color:#c3c9bd; max-width: 50ch; margin: 0 auto 30px; font-size: 17px; }
+  .cta .actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+
+  /* Workout tone: dark, bold top-nav; near-black footer */
+  .site-nav { --nav-bg: rgba(8,13,18,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
+  .site-footer { --foot-bg: var(--c-near-black); --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #1c252c; }
+</style>
+
+<!-- Structured data: prices are unknown, so the offers carry no price. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#webpage",
+      "url": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/",
+      "name": "Klippekort og abonnement til træning | Vinnie Davida Søndergaard",
+      "description": "Klippekort eller abonnement til udendørs TRX ved vandet i København? Se forskellen, hvem det passer til, og giv et klippekort i gave.",
+      "isPartOf": {
+        "@id": "https://vinnie-davida-sondergaard.dk/#website"
+      },
+      "inLanguage": "da-DK",
+      "about": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx"
+      },
+      "author": {
+        "@id": "https://vinnie-davida-sondergaard.dk/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://vinnie-davida-sondergaard.dk/assets/images/workout-udendoers-2.webp"
+      },
+      "breadcrumb": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#faq"
+      }
+    },
+    {
+      "@type": "OfferCatalog",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#offers",
+      "name": "Klippekort og abonnement — udendørs TRX",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "name": "Klippekort til udendørs TRX",
+          "description": "Fleksibelt klippekort: vælg selv, hvilke hold du deltager i. Kan også gives som gavekort.",
+          "url": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#klippekort",
+          "itemOffered": { "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx" },
+          "seller": { "@id": "https://vinnie-davida-sondergaard.dk/#person" }
+        },
+        {
+          "@type": "Offer",
+          "name": "Abonnement til udendørs TRX",
+          "description": "Fast træningsrytme på de ugentlige hold ved vandet i København.",
+          "url": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#abonnement",
+          "itemOffered": { "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx" },
+          "seller": { "@id": "https://vinnie-davida-sondergaard.dk/#person" }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forside",
+          "item": "https://vinnie-davida-sondergaard.dk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Workout",
+          "item": "https://vinnie-davida-sondergaard.dk/workout/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Klippekort og abonnement"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Hvad koster et klippekort eller et abonnement?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Kontakt mig for aktuelle priser. Ring på +45 25 61 60 00 eller skriv til vinnie@davida-sondergaard.dk, så får du de gældende priser og muligheder." }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan jeg bruge mit klippekort på alle hold?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Klippekortet er lavet til fleksibilitet: du vælger selv mellem holdene mandag kl. 06:30, onsdag kl. 17:00 og lørdag kl. 09:00, så længe der er ledige pladser. Der er maks 12 pladser pr. hold." }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan jeg give et klippekort i gave?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Ja. Et klippekort kan gives som gavekort, for eksempel til jul eller fødselsdag. Skriv eller ring, så finder vi den rigtige gave sammen." }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvordan køber jeg et klippekort eller et abonnement?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Udfyld tilmeldingen på workout-siden og skriv i beskeden, om du ønsker klippekort, abonnement eller et gavekort. Du kan også ringe på +45 25 61 60 00 eller skrive til vinnie@davida-sondergaard.dk." }
+        },
+        {
+          "@type": "Question",
+          "name": "Kan jeg skifte fra klippekort til abonnement?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Kontakt mig, så finder vi den løsning, der passer til din hverdag lige nu." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- Umami analytics (self-hosted, cookieless — stores nothing on the visitor's
+     device, so it runs without consent and is unaffected by the cookie banner). -->
+<!-- Umami analytics: production-hostname guard — local dev (localhost/127.0.0.1/preview domains) never reports to the vinnie-davida-sondergaard.dk production site. -->
+<script>
+(function(){var H="vinnie-davida-sondergaard.dk",d=document;if(location.hostname===H||location.hostname==="www."+H){var s=d.createElement("script");s.src="https://umami.robert-jensen.dk/script.js";s.defer=true;s.dataset.websiteId="a69e5bab-fe9e-46c9-9f9f-39545f3791a4";s.dataset.performance="true";d.head.appendChild(s);}})();
+</script>
+</head>
+<body class="focus-workout">
+  <!-- CANONICAL SHARED TOP-NAV (sub-sites) — see .site-nav in tokens.css. -->
+  <nav class="site-nav">
+    <a class="brand" href="../../" aria-label="Vinnie Davida Søndergaard — forside">
+      <img src="../../assets/images/logo-wordmark.png" alt="Vinnie Davida Søndergaard" width="95" height="30" fetchpriority="high">
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Åbn menu" aria-expanded="false" aria-controls="primary-nav">
+      <span class="bars" aria-hidden="true"></span>
+    </button>
+    <div class="nav-links" id="primary-nav">
+      <a href="../../">Forside</a>
+      <a href="../../klinik/">Klinik</a>
+      <a href="../../workout/" class="is-current">Workout</a>
+      <a href="../../people-performance/">People &amp; Performance</a>
+      <a href="../../om/">Om</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Brødkrumme">
+        <a href="../../">Forside</a> › <a href="../">Workout</a> › <span aria-current="page">Klippekort og abonnement</span>
+      </nav>
+      <span class="kicker">Udendørs TRX i København</span>
+      <h1>Klippekort eller abonnement?</h1>
+      <p>Der er to måder at træne med mig ved vandet på: et klippekort, hvor du selv vælger dine hold, eller et abonnement med en fast rytme. Begge giver dig 60 minutter med styrke, puls, balance og teknik — og afspænding til sidst.</p>
+      <div class="actions">
+        <a class="btn" href="../#signup">Tilmeld dig et hold</a>
+        <a class="btn ghost" href="#gavekort">Giv et gavekort</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+  <section class="section">
+    <div class="wrap">
+      <div class="prose">
+        <h2>To måder at træne på</h2>
+        <p>Nogle har en kalender, der ligner sig selv uge efter uge. Andre har vagter, børn, rejser eller projekter, der vender op og ned på planen. Derfor kan du træne hos mig på to måder. Træningen er den samme: udendørs TRX og funktionel træning på bryggen, maks 12 på holdet, så jeg kan se og rette hver enkelt.</p>
+      </div>
+
+      <div class="compare">
+        <article class="option" id="klippekort">
+          <h3>Klippekort</h3>
+          <span class="tag">Fleksibelt — du vælger selv</span>
+          <dl>
+            <dt>Sådan fungerer det</dt>
+            <dd>Du bruger et klip, hver gang du træner, og vælger selv hold fra uge til uge.</dd>
+            <dt>Hold</dt>
+            <dd>Mandag 06:30, onsdag 17:00 eller lørdag 09:00 — efter ledige pladser.</dd>
+            <dt>Antal klip og gyldighed</dt>
+            <!-- TODO(vinnie): antal klip pr. kort og hvor længe kortet er gyldigt -->
+            <dd>Kontakt mig for de aktuelle muligheder.</dd>
+            <dt>Pris</dt>
+            <!-- TODO(vinnie): pris(er) for klippekort -->
+            <dd>Kontakt mig for aktuelle priser.</dd>
+            <dt>Passer til dig, der</dt>
+            <dd>har en skiftende hverdag, vil prøve træningen af, eller skal give træning i gave.</dd>
+          </dl>
+        </article>
+
+        <article class="option" id="abonnement">
+          <h3>Abonnement</h3>
+          <span class="tag">Fast rytme — hver uge</span>
+          <dl>
+            <dt>Sådan fungerer det</dt>
+            <dd>Du træner fast og bygger en vane, hvor træningen bare er en del af ugen.</dd>
+            <dt>Hold</dt>
+            <dd>De faste ugentlige hold ved vandet.</dd>
+            <dt>Binding og opsigelse</dt>
+            <!-- TODO(vinnie): bindingsperiode, opsigelsesvarsel og hvor mange gange pr. uge abonnementet dækker -->
+            <dd>Kontakt mig for de aktuelle vilkår.</dd>
+            <dt>Pris</dt>
+            <!-- TODO(vinnie): pris for abonnement (pr. måned eller periode) -->
+            <dd>Kontakt mig for aktuelle priser.</dd>
+            <dt>Passer til dig, der</dt>
+            <dd>vil have kontinuitet, mærke fremgang over tid og gerne vil have, at det er besluttet på forhånd.</dd>
+          </dl>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <h2>Hvilken passer til dig?</h2>
+      <p>Mit ærlige råd: vælg den form, du rent faktisk kan holde fast i. Den bedste træning er den, du møder op til.</p>
+      <ul>
+        <li><strong>Vælg klippekort</strong>, hvis du ikke kan love dig selv en fast dag, eller hvis du vil mærke stemningen på holdet, før du binder dig til en rytme.</li>
+        <li><strong>Vælg abonnement</strong>, hvis du ved, at du trives med struktur. En fast aftale med dig selv gør det lettere at komme ud af døren — også en mandag morgen kl. 06:30.</li>
+      </ul>
+      <p>Er du ny med TRX, så læs <a href="../hvad-er-trx/">hvad TRX er</a> og mine tips til at komme godt i gang i <a href="../trx-for-begyndere/">TRX for begyndere</a>. Vil du træne lidt hjemme mellem holdene, finder du inspiration i <a href="../trx-oevelser/">TRX-øvelser</a>.</p>
+    </div>
+  </section>
+
+  <section class="section gift" id="gavekort">
+    <div class="wrap">
+      <div class="prose">
+        <span class="kicker">Gavekort</span>
+        <h2>Giv et klippekort i gave</h2>
+        <p>Leder du efter en gave til en, der træner — eller til en, der gerne vil i gang? Et klippekort er en gave, der bliver brugt. I stedet for en ting, der havner i skuffen, giver du timer under åben himmel, frisk luft og et hold, der trækker én med.</p>
+        <p>Klippekortet passer fint som julegave, fødselsdagsgave eller en tak til en kollega, ven eller partner. Modtageren vælger selv sine hold, så gaven passer ind i deres hverdag og ikke din.</p>
+        <!-- TODO(vinnie): hvordan gavekortet leveres (pdf, print, kort) og om det kan gives med et beløb eller et antal klip -->
+        <p>Skriv eller ring, så finder vi den rigtige gave sammen.</p>
+      </div>
+      <figure>
+        <img src="../../assets/images/workout-udendoers-2.webp"
+             srcset="../../assets/images/workout-udendoers-2-760.webp 760w,
+                     ../../assets/images/workout-udendoers-2.webp 1500w"
+             sizes="(max-width: 860px) calc(100vw - 48px), 45vw"
+             alt="Deltagere i gang med funktionel træning på bryggen ved vandet i København" loading="lazy" width="1500" height="844">
+      </figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <h2>Sådan køber du</h2>
+      <!-- TODO(vinnie): bekræft købsflowet (betaling, MobilePay, faktura) — i dag sker det via tilmelding/kontakt -->
+      <p>Lige nu klarer vi det personligt. Det tager to minutter:</p>
+      <ul>
+        <li>Udfyld <a href="../#signup">tilmeldingen på workout-siden</a> og skriv i beskeden, om du vil have klippekort, abonnement eller et gavekort.</li>
+        <li>Eller ring på <a href="tel:+4525616000">+45 25 61 60 00</a>.</li>
+        <li>Eller skriv til <a href="mailto:vinnie@davida-sondergaard.dk">vinnie@davida-sondergaard.dk</a>.</li>
+      </ul>
+      <p>Så vender jeg tilbage med priser, vilkår og det praktiske. Træner du gerne om vinteren, så læs også om <a href="../udendoers-traening-om-vinteren/">udendørs træning om vinteren</a>.</p>
+    </div>
+  </section>
+
+  <section class="section faq">
+    <div class="wrap prose">
+      <h2>Ofte stillede spørgsmål</h2>
+      <details>
+        <summary>Hvad koster et klippekort eller et abonnement?</summary>
+        <!-- TODO(vinnie): indsæt priser her og i FAQPage-schemaet, når de er klar -->
+        <p>Kontakt mig for aktuelle priser. Ring på +45 25 61 60 00 eller skriv til vinnie@davida-sondergaard.dk, så får du de gældende priser og muligheder.</p>
+      </details>
+      <details>
+        <summary>Kan jeg bruge mit klippekort på alle hold?</summary>
+        <p>Klippekortet er lavet til fleksibilitet: du vælger selv mellem holdene mandag kl. 06:30, onsdag kl. 17:00 og lørdag kl. 09:00, så længe der er ledige pladser. Der er maks 12 pladser pr. hold.</p>
+      </details>
+      <details>
+        <summary>Kan jeg give et klippekort i gave?</summary>
+        <p>Ja. Et klippekort kan gives som gavekort, for eksempel til jul eller fødselsdag. Skriv eller ring, så finder vi den rigtige gave sammen.</p>
+      </details>
+      <details>
+        <summary>Hvordan køber jeg et klippekort eller et abonnement?</summary>
+        <p>Udfyld tilmeldingen på workout-siden og skriv i beskeden, om du ønsker klippekort, abonnement eller et gavekort. Du kan også ringe på +45 25 61 60 00 eller skrive til vinnie@davida-sondergaard.dk.</p>
+      </details>
+      <details>
+        <summary>Kan jeg skifte fra klippekort til abonnement?</summary>
+        <!-- TODO(vinnie): bekræft regler for at skifte mellem klippekort og abonnement -->
+        <p>Kontakt mig, så finder vi den løsning, der passer til din hverdag lige nu.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="section cta">
+    <div class="wrap">
+      <h2>Klar til at træne ved vandet?</h2>
+      <p>Der er kun 12 pladser på hvert hold. Skriv dig op, så finder vi ud af, om klippekort eller abonnement passer bedst til dig.</p>
+      <div class="actions">
+        <a class="btn" href="../#signup">Tilmeld dig et hold</a>
+        <a class="btn ghost" href="../">Se holdene</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- CANONICAL SHARED FOOTER — identical across all pages (see tokens.css). -->
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <div>
+        <p class="foot-brand">Vinnie Davida Søndergaard</p>
+        <p>Jeg er drevet af at udvikle og optimere mennesker — klinik, udendørs træning og People &amp; Performance.</p>
+      </div>
+      <div>
+        <h2 class="foot-head">Kontakt</h2>
+        <p><a href="tel:+4525616000">+45 25 61 60 00</a></p>
+        <p><a href="mailto:vinnie@davida-sondergaard.dk">vinnie@davida-sondergaard.dk</a></p>
+        <p>Vejlegade 12, kld. th.<br>2100 København Ø</p>
+        <p>CVR 30259939</p>
+      </div>
+      <div>
+        <h2 class="foot-head">Følg med</h2>
+        <div class="social">
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Vinnie%20Davida%20S%C3%B8ndergaard" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/lifepoweredthroughinside" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/vinnie_davida_sondergaard" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <div class="foot-legal">
+        <a href="../../privatlivspolitik.html">Privatlivspolitik</a>
+        <a href="../../cookie-politik.html">Cookie-politik</a>
+      </div>
+      © <span id="year">2026</span> Vinnie Davida Søndergaard · CVR 30259939
+      <span class="foot-credit">Bygget af <a href="https://www.12f.dk/" target="_blank" rel="noopener">12F</a></span>
+    </div>
+  </footer>
+  <script src="../../assets/js/nav.js" defer></script>
+  <script src="../../assets/js/reveal.js" defer></script>
+  <script src="../../assets/js/cookie.js" data-path-prefix="../../" defer></script>
+</body>
+</html>

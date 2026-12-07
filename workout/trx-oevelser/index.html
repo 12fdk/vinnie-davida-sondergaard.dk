@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');</script>
+<title>TRX øvelser og program for begyndere | Vinnie Davida Søndergaard</title>
+<link rel="canonical" href="https://vinnie-davida-sondergaard.dk/workout/trx-oevelser/">
+<meta name="description" content="8 grundlæggende TRX øvelser trin for trin – med lettere og sværere varianter, typiske fejl og et enkelt TRX program. Lær teknikken på hold i København.">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="../../assets/images/source/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/images/source/favicon.png">
+<meta name="theme-color" content="#080d12">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vinnie Davida Søndergaard">
+<meta property="og:locale" content="da_DK">
+<meta property="og:title" content="TRX øvelser og program for begyndere | Vinnie Davida Søndergaard">
+<meta property="og:description" content="8 grundlæggende TRX øvelser trin for trin – med lettere og sværere varianter, typiske fejl og et enkelt TRX program. Lær teknikken på hold i København.">
+<meta property="og:url" content="https://vinnie-davida-sondergaard.dk/workout/trx-oevelser/">
+<meta property="og:image" content="https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="TRX øvelser og program for begyndere | Vinnie Davida Søndergaard">
+<meta name="twitter:description" content="8 grundlæggende TRX øvelser trin for trin – med lettere og sværere varianter, typiske fejl og et enkelt TRX program. Lær teknikken på hold i København.">
+<meta name="twitter:image" content="https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg">
+<!-- Preload the hero photo (a CSS background, otherwise discovered late) — the LCP element. -->
+<link rel="preload" as="image" href="../../assets/images/source/split-trx.webp" fetchpriority="high">
+<!-- Self-hosted variable fonts (see @font-face in tokens.css). -->
+<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/oswald-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/worksans-latin.woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<style>
+  /* Workout tone: bold, dark, energetic, punchy */
+  body { background: var(--c-near-black); color: #e9ece6; }
+  h1, h2, h3 { color: #fff; text-transform: uppercase; letter-spacing: .01em; }
+
+  .hero { position: relative; min-height: 62vh; display: flex; align-items: flex-end;
+    background: url('../../assets/images/source/split-trx.webp') center/cover; }
+  .hero::after { content:""; position:absolute; inset:0;
+    background: linear-gradient(180deg, rgba(8,13,18,.6) 0%, rgba(8,13,18,.45) 40%, rgba(8,13,18,.96) 100%); }
+  .hero .wrap { position: relative; z-index: 1; padding-bottom: 56px; padding-top: 120px; }
+  .hero h1 { font-size: clamp(38px, 7vw, 80px); font-weight: 700; line-height: .95; margin-bottom: 20px; }
+  .hero p { font-size: 19px; max-width: 56ch; color: #d4d8d0; }
+
+  .crumbs { font-size: 14px; color: #8f978c; margin-bottom: 18px; }
+  .crumbs a { color: var(--c-sage); }
+
+  .prose .wrap { max-width: 760px; }
+  .prose h2 { font-size: clamp(26px,3.6vw,40px); margin-bottom: 18px; }
+  .prose p, .prose li { font-size: 17px; color: #c3c9bd; }
+  .prose p + p { margin-top: 14px; }
+  .prose a, .ex a { color: var(--c-sage); text-decoration: underline; text-underline-offset: 3px; }
+
+  .exercises .section-head p { font-size: 17px; color: #c3c9bd; margin-top: 14px; max-width: 60ch; }
+  .ex-list { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
+  .ex { border: 1px solid #2c3f46; border-radius: 8px; padding: 26px; background: #11181f; }
+  .ex h3 { font-size: clamp(22px,2.6vw,28px); margin-bottom: 6px; }
+  .ex h3 .num { color: var(--c-sage); margin-right: 8px; }
+  .ex .trains { font-size: 14px; text-transform: uppercase; letter-spacing: .1em; color: var(--c-sage);
+    font-family: var(--font-head); margin-bottom: 14px; }
+  .ex ol { padding-left: 20px; margin: 0 0 16px; color: #d4d8d0; }
+  .ex ol li { margin-bottom: 6px; }
+  .ex dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 0; font-size: 15px; color: #c3c9bd; }
+  .ex dt { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .06em; color: #fff; }
+  .ex dd { margin: 0; }
+  @media (max-width: 400px){ .ex-list { grid-template-columns: 1fr; } }
+
+  .photo-wrap { max-width: 808px; margin-top: 0; margin-bottom: 0; }
+  .photo { margin: 0; border-radius: 8px; overflow: hidden; border: 1px solid #1c252c; background: #11181f; }
+  .photo img { width: 100%; height: auto; display: block; }
+
+  .program table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 16px; }
+  .program caption { text-align: left; font-family: var(--font-head); text-transform: uppercase;
+    letter-spacing: .08em; color: var(--c-sage); padding-bottom: 10px; }
+  .program th, .program td { text-align: left; padding: 12px 10px; border-bottom: 1px solid #2c3f46; color: #d4d8d0; }
+  .program th { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .06em; color: #fff; font-weight: 600; }
+
+  .cta { text-align: center; background: #11181f; }
+  .cta h2 { font-size: clamp(30px,5vw,52px); margin-bottom: 16px; }
+  .cta p { color:#c3c9bd; max-width: 52ch; margin: 0 auto 30px; font-size: 17px; }
+  .related { list-style: none; padding: 0; margin: 34px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; }
+  .related a { color: var(--c-sage); text-decoration: underline; text-underline-offset: 3px; }
+
+  /* Workout tone: dark, bold top-nav over the hero; near-black footer */
+  .site-nav { --nav-bg: rgba(8,13,18,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
+  .site-footer { --foot-bg: var(--c-near-black); --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #1c252c; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/trx-oevelser/#webpage",
+      "url": "https://vinnie-davida-sondergaard.dk/workout/trx-oevelser/",
+      "name": "TRX øvelser og program for begyndere | Vinnie Davida Søndergaard",
+      "description": "8 grundlæggende TRX øvelser trin for trin – med lettere og sværere varianter, typiske fejl og et enkelt TRX program. Lær teknikken på hold i København.",
+      "isPartOf": {
+        "@id": "https://vinnie-davida-sondergaard.dk/#website"
+      },
+      "inLanguage": "da-DK",
+      "about": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx"
+      },
+      "author": {
+        "@id": "https://vinnie-davida-sondergaard.dk/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/trx-oevelser/#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/trx-oevelser/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forside",
+          "item": "https://vinnie-davida-sondergaard.dk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Workout",
+          "item": "https://vinnie-davida-sondergaard.dk/workout/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "TRX øvelser"
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- Umami analytics (self-hosted, cookieless — stores nothing on the visitor's
+     device, so it runs without consent and is unaffected by the cookie banner). -->
+<!-- Umami analytics: production-hostname guard — local dev (localhost/127.0.0.1/preview domains) never reports to the vinnie-davida-sondergaard.dk production site. -->
+<script>
+(function(){var H="vinnie-davida-sondergaard.dk",d=document;if(location.hostname===H||location.hostname==="www."+H){var s=d.createElement("script");s.src="https://umami.robert-jensen.dk/script.js";s.defer=true;s.dataset.websiteId="a69e5bab-fe9e-46c9-9f9f-39545f3791a4";s.dataset.performance="true";d.head.appendChild(s);}})();
+</script>
+</head>
+<body class="focus-workout">
+  <!-- CANONICAL SHARED TOP-NAV (sub-sites) — see .site-nav in tokens.css. -->
+  <nav class="site-nav">
+    <a class="brand" href="../../" aria-label="Vinnie Davida Søndergaard — forside">
+      <img src="../../assets/images/logo-wordmark.png" alt="Vinnie Davida Søndergaard" width="95" height="30" fetchpriority="high">
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Åbn menu" aria-expanded="false" aria-controls="primary-nav">
+      <span class="bars" aria-hidden="true"></span>
+    </button>
+    <div class="nav-links" id="primary-nav">
+      <a href="../../">Forside</a>
+      <a href="../../klinik/">Klinik</a>
+      <a href="../../workout/" class="is-current">Workout</a>
+      <a href="../../people-performance/">People &amp; Performance</a>
+      <a href="../../om/">Om</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Brødkrumme"><a href="../../">Forside</a> › <a href="../">Workout</a> › <span aria-current="page">TRX øvelser</span></nav>
+      <span class="kicker">TRX-guide</span>
+      <h1>TRX øvelser for begyndere</h1>
+      <p>Otte grundøvelser, jeg selv bruger igen og igen – forklaret trin for trin, med en lettere og en sværere variant og den fejl, jeg oftest ser. Til sidst får du et enkelt TRX program, du kan gå i gang med.</p>
+    </div>
+  </header>
+
+  <main>
+  <section class="section prose">
+    <div class="wrap">
+      <h2>Din krop er vægten – vinklen er knappen</h2>
+      <p>Med TRX træner du med din egen kropsvægt i to justerbare stropper. Det smarte er, at du styrer sværhedsgraden med din kropsvinkel. Jo mere vandret din krop er, jo mere af din vægt skal du løfte. Står du mere oprejst, bliver det lettere.</p>
+      <p>Hver øvelse kræver også, at du holder kroppen stabil, så din core og din balance arbejder hele tiden. Er du helt ny, så start med at læse <a href="../hvad-er-trx/">hvad TRX er</a> og min guide til <a href="../trx-for-begyndere/">TRX for begyndere</a>.</p>
+    </div>
+  </section>
+
+  <section class="section exercises" aria-labelledby="ex-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">8 grundøvelser</span>
+        <h2 id="ex-title">TRX øvelser trin for trin</h2>
+        <p>Lav dem roligt og kontrolleret. Teknik først – tempo og vinkel kommer bagefter.</p>
+      </div>
+      <div class="ex-list">
+
+        <article class="ex">
+          <!-- TODO(vinnie): photo of TRX row -->
+          <h3><span class="num">01</span>TRX row</h3>
+          <p class="trains">Træner: ryg, bagside af skuldre, biceps</p>
+          <ol>
+            <li>Stå med front mod ankerpunktet, og hold et håndtag i hver hånd.</li>
+            <li>Gå fødderne lidt frem, og læn dig tilbage med strakte arme.</li>
+            <li>Træk brystet op mod håndtagene, og klem skulderbladene sammen.</li>
+            <li>Sænk dig langsomt tilbage.</li>
+          </ol>
+          <dl>
+            <dt>Lettere</dt><dd>Stå mere oprejst.</dd>
+            <dt>Sværere</dt><dd>Gå fødderne tættere på ankeret.</dd>
+            <dt>Typisk fejl</dt><dd>Hofterne hænger. Hold kroppen lige som en planke.</dd>
+          </dl>
+        </article>
+
+        <article class="ex">
+          <!-- TODO(vinnie): photo of TRX chest press -->
+          <h3><span class="num">02</span>Chest press</h3>
+          <p class="trains">Træner: bryst, forside af skuldre, triceps, core</p>
+          <ol>
+            <li>Stå med ryggen til ankeret, og hold håndtagene i brysthøjde.</li>
+            <li>Læn dig frem med strakte arme og stramme mavemuskler.</li>
+            <li>Bøj albuerne, og sænk brystet ned mellem hænderne.</li>
+            <li>Pres dig tilbage til start.</li>
+          </ol>
+          <dl>
+            <dt>Lettere</dt><dd>Gå frem, så du står mere oprejst.</dd>
+            <dt>Sværere</dt><dd>Gå tilbage mod ankeret, så du læner dig mere.</dd>
+            <dt>Typisk fejl</dt><dd>Lændesvaj. Spænd balder og mave.</dd>
+          </dl>
+        </article>
+
+        <article class="ex">
+          <!-- TODO(vinnie): photo of TRX squat -->
+          <h3><span class="num">03</span>TRX squat</h3>
+          <p class="trains">Træner: lår, balder, mobilitet</p>
+          <ol>
+            <li>Stå med front mod ankeret, fødderne i hoftebredde.</li>
+            <li>Hold håndtagene med let bøjede arme.</li>
+            <li>Sæt dig ned og tilbage, som mod en stol.</li>
+            <li>Pres gennem hælene op til stående.</li>
+          </ol>
+          <dl>
+            <dt>Lettere</dt><dd>Læn dig lidt tilbage, og brug stropperne mere.</dd>
+            <dt>Sværere</dt><dd>Brug dem mindre, eller lav et lille hop op.</dd>
+            <dt>Typisk fejl</dt><dd>Knæene falder ind. Pres dem ud over tæerne.</dd>
+          </dl>
+        </article>
+
+        <article class="ex">
+          <!-- TODO(vinnie): photo of TRX lunge -->
+          <h3><span class="num">04</span>Bagudlunge</h3>
+          <p class="trains">Træner: lår, balder, balance</p>
+          <ol>
+            <li>Stå med front mod ankeret, og hold håndtagene.</li>
+            <li>Tag et langt skridt bagud, og sænk det bageste knæ mod jorden.</li>
+            <li>Pres op gennem forreste hæl, og saml benene.</li>
+          </ol>
+          <dl>
+            <dt>Lettere</dt><dd>Læn dig tilbage, og brug stropperne som støtte.</dd>
+            <dt>Sværere</dt><dd>Stå med ryggen til ankeret og bageste fod i fodløkken.</dd>
+            <dt>Typisk fejl</dt><dd>For kort skridt, så knæet skyder langt frem.</dd>
+          </dl>
+        </article>
+
+        <article class="ex">
+          <!-- TODO(vinnie): photo of TRX plank -->
+          <h3><span class="num">05</span>TRX plank</h3>
+          <p class="trains">Træner: core, skuldre</p>
+          <ol>
+            <li>Sæt fødderne i fodløkkerne, og læg dig på maven under ankeret.</li>
+            <li>Kom op på underarmene.</li>
+            <li>Løft hofterne, så kroppen er lige fra hoved til hæl.</li>
+            <li>Hold 20–40 sekunder, og træk vejret roligt.</li>
+          </ol>
+          <dl>
+            <dt>Lettere</dt><dd>Planke på jorden uden stropper.</dd>
+            <dt>Sværere</dt><dd>Kom op på strakte arme.</dd>
+            <dt>Typisk fejl</dt><dd>Hofterne går op i en spids. Hold linjen.</dd>
+          </dl>
+        </article>
+
+        <article class="ex">
+          <!-- TODO(vinnie): photo of TRX knee tuck -->
+          <h3><span class="num">06</span>Knee tuck</h3>
+          <p class="trains">Træner: mave, hoftebøjere, skuldre</p>
+          <ol>
+            <li>Start i plankestilling på strakte arme med fødderne i løkkerne.</li>
+            <li>Træk knæene ind mod brystet.</li>
+            <li>Stræk benene ud igen under kontrol.</li>
+          </ol>
+          <dl>
+            <dt>Lettere</dt><dd>Hold kun planken, eller træk ét knæ ad gangen.</dd>
+            <dt>Sværere</dt><dd>Pike: hold benene strakte, og løft hofterne højt.</dd>
+            <dt>Typisk fejl</dt><dd>Svaj i lænden, når benene strækkes.</dd>
+          </dl>
+        </article>
+
+        <article class="ex">
+          <!-- TODO(vinnie): photo of TRX Y-fly -->
+          <h3><span class="num">07</span>Y-fly</h3>
+          <p class="trains">Træner: øvre ryg, skuldre, holdning</p>
+          <ol>
+            <li>Stå som i row, og læn dig tilbage med strakte arme.</li>
+            <li>Før armene op og ud i et Y over hovedet.</li>
+            <li>Sænk dig langsomt tilbage.</li>
+          </ol>
+          <dl>
+            <dt>Lettere</dt><dd>Stå mere oprejst.</dd>
+            <dt>Sværere</dt><dd>Gå fødderne tættere på ankeret.</dd>
+            <dt>Typisk fejl</dt><dd>Skuldrene kryber op mod ørerne.</dd>
+          </dl>
+        </article>
+
+        <article class="ex">
+          <!-- TODO(vinnie): photo of TRX hamstring curl -->
+          <h3><span class="num">08</span>Hamstring curl</h3>
+          <p class="trains">Træner: baglår, balder, core</p>
+          <ol>
+            <li>Lig på ryggen med hælene i fodløkkerne under ankeret.</li>
+            <li>Løft hofterne fra jorden.</li>
+            <li>Træk hælene ind mod numsen, og hold hofterne oppe.</li>
+            <li>Stræk benene langsomt ud igen.</li>
+          </ol>
+          <dl>
+            <dt>Lettere</dt><dd>Lav kun hofteløftet.</dd>
+            <dt>Sværere</dt><dd>Lav øvelsen på ét ben.</dd>
+            <dt>Typisk fejl</dt><dd>Hofterne falder, når du curler.</dd>
+          </dl>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section prose program" aria-labelledby="prog-title">
+    <div class="wrap">
+      <h2 id="prog-title">Et enkelt TRX program</h2>
+      <p>Her er et cirkelprogram, du kan lave to gange om ugen. Lav hver øvelse i 40 sekunder, og hold 20 sekunders pause. Når en runde er færdig, holder du 1–2 minutters pause. Start med 2 runder, og gå op til 3, når teknikken sidder.</p>
+      <table>
+        <caption>Cirkel – 40 sek. arbejde / 20 sek. pause</caption>
+        <thead>
+          <tr><th scope="col">#</th><th scope="col">Øvelse</th><th scope="col">Fokus</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>TRX squat</td><td>Ben</td></tr>
+          <tr><td>2</td><td>TRX row</td><td>Træk</td></tr>
+          <tr><td>3</td><td>Bagudlunge (skift ben halvvejs)</td><td>Ben og balance</td></tr>
+          <tr><td>4</td><td>Chest press</td><td>Pres</td></tr>
+          <tr><td>5</td><td>Hamstring curl</td><td>Bagside</td></tr>
+          <tr><td>6</td><td>Y-fly</td><td>Holdning</td></tr>
+          <tr><td>7</td><td>Knee tuck eller plank</td><td>Core</td></tr>
+        </tbody>
+      </table>
+      <p>Hele programmet tager cirka 20–25 minutter med opvarmning. Slut af med et par minutters rolig udstrækning og vejrtrækning – på holdet slutter vi altid med afspænding.</p>
+    </div>
+  </section>
+
+  <figure class="wrap photo-wrap">
+    <div class="photo">
+      <img src="../../assets/images/workout-udendoers-2.webp"
+           srcset="../../assets/images/workout-udendoers-2-760.webp 760w,
+                   ../../assets/images/workout-udendoers-2.webp 1500w"
+           sizes="(max-width: 808px) calc(100vw - 40px), 760px" alt="Deltagere laver TRX øvelser på bryggen ved vandet i København" loading="lazy" width="1500" height="844">
+    </div>
+  </figure>
+
+  <section class="section prose" aria-labelledby="safe-title">
+    <div class="wrap">
+      <h2 id="safe-title">Træn sikkert</h2>
+      <ul>
+        <li>Varm op i 5–10 minutter med let puls og bevægelse.</li>
+        <li>Tjek, at ankeret sidder fast, og at stropperne har samme længde.</li>
+        <li>Hold stropperne stramme i hele bevægelsen – ingen ryk.</li>
+        <li>Stop, hvis det gør ondt, eller du bliver svimmel. Ømme muskler er fint, smerte er ikke.</li>
+        <li>Har du en skade, så tal med en læge eller fysioterapeut, før du starter.</li>
+      </ul>
+      <p>Trænger kroppen til omsorg efter træningen, tilbyder jeg også <a href="../../klinik/">fysiurgisk massage i klinikken</a>.</p>
+    </div>
+  </section>
+
+  <section class="section cta" aria-labelledby="cta-title">
+    <div class="wrap">
+      <h2 id="cta-title">Lær teknikken på holdet</h2>
+      <p>Øvelserne er enkle på papiret, men det er de små detaljer, der gør forskellen. På mine udendørs hold på bryggen ved vandet i København retter jeg din teknik, så du får mest ud af hver gentagelse. Maks 12 på holdet og 60 minutter med styrke, puls, balance og teknik.</p>
+      <!-- TODO(vinnie): confirm whether TRX equipment is provided on the hold, and whether the hold suits complete beginners -->
+      <a class="btn" href="../#signup">Tilmeld dig et hold</a>
+      <ul class="related">
+        <li><a href="../hvad-er-trx/">Hvad er TRX?</a></li>
+        <li><a href="../trx-for-begyndere/">TRX for begyndere</a></li>
+        <li><a href="../udendoers-traening-om-vinteren/">Udendørs træning om vinteren</a></li>
+        <li><a href="../klippekort-og-abonnement/">Klippekort og abonnement</a></li>
+      </ul>
+    </div>
+  </section>
+  </main>
+
+  <!-- CANONICAL SHARED FOOTER — identical across all pages (see tokens.css). -->
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <div>
+        <p class="foot-brand">Vinnie Davida Søndergaard</p>
+        <p>Jeg er drevet af at udvikle og optimere mennesker — klinik, udendørs træning og People &amp; Performance.</p>
+      </div>
+      <div>
+        <h2 class="foot-head">Kontakt</h2>
+        <p><a href="tel:+4525616000">+45 25 61 60 00</a></p>
+        <p><a href="mailto:vinnie@davida-sondergaard.dk">vinnie@davida-sondergaard.dk</a></p>
+        <p>Vejlegade 12, kld. th.<br>2100 København Ø</p>
+        <p>CVR 30259939</p>
+      </div>
+      <div>
+        <h2 class="foot-head">Følg med</h2>
+        <div class="social">
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Vinnie%20Davida%20S%C3%B8ndergaard" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/lifepoweredthroughinside" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/vinnie_davida_sondergaard" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <div class="foot-legal">
+        <a href="../../privatlivspolitik.html">Privatlivspolitik</a>
+        <a href="../../cookie-politik.html">Cookie-politik</a>
+      </div>
+      © <span id="year">2026</span> Vinnie Davida Søndergaard · CVR 30259939
+      <span class="foot-credit">Bygget af <a href="https://www.12f.dk/" target="_blank" rel="noopener">12F</a></span>
+    </div>
+  </footer>
+  <script src="../../assets/js/nav.js" defer></script>
+  <script src="../../assets/js/reveal.js" defer></script>
+  <script src="../../assets/js/cookie.js" data-path-prefix="../../" defer></script>
+</body>
+</html>

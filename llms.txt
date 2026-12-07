@@ -22,6 +22,11 @@ Sproget på hele sitet er dansk. Alle sider er offentlige og må gerne citeres.
 - [Forside](https://vinnie-davida-sondergaard.dk/): Overblik over de tre fokusområder — klinik, udendørs træning og People & Performance.
 - [Klinik — fysiurgisk massage](https://vinnie-davida-sondergaard.dk/klinik/): Fysiurgisk massage og kropsbehandling på Østerbro. Behandlinger og vejledende priser: fysiurgisk massage 60 min / 750 kr, kropsbehandling 75 min / 895 kr, restitution & stræk 45 min / 595 kr, skræddersyet forløb efter aftale. Online booking, adresse og praktisk information.
 - [Workout — udendørs TRX](https://vinnie-davida-sondergaard.dk/workout/): TRX og funktionel holdtræning under åben himmel ved vandet — styrke, puls, balance og teknik med afsluttende afspænding. Maks 12 pladser pr. hold. Tilmelding på siden.
+  - [Hvad er TRX?](https://vinnie-davida-sondergaard.dk/workout/hvad-er-trx/): Guide til TRX/slyngetræning — hvordan kropsvægt og vinkel styrer belastningen, effekt og hvorfor udendørs.
+  - [TRX for begyndere](https://vinnie-davida-sondergaard.dk/workout/trx-for-begyndere/): Sådan foregår den første time på holdet, hvad du skal have med, og råd til nye.
+  - [TRX-øvelser](https://vinnie-davida-sondergaard.dk/workout/trx-oevelser/): 8 grundlæggende TRX-øvelser trin for trin med varianter og et enkelt program.
+  - [Udendørs træning om vinteren](https://vinnie-davida-sondergaard.dk/workout/udendoers-traening-om-vinteren/): Påklædning, opvarmning og træning i kulde, regn og mørke.
+  - [Klippekort og abonnement](https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/): To måder at træne på holdet — klippekort (kan gives i gave) eller abonnement.
 - [People & Performance](https://vinnie-davida-sondergaard.dk/people-performance/): Ydelser til virksomheder — huscoach, 1:1 mentoring og forløb, talentværktøjet Play Your Talent, workshops og foredrag samt ergonomi og APV. Signaturkonceptet MiBo Gold om balancen mellem den maskuline og den feminine kraft. Podcasten "Mod til Indsigt & Udvikling".
 - [Om Vinnie](https://vinnie-davida-sondergaard.dk/om/): Historien, værdierne og fagligheden — opvækst, 13 år som bokser, uddannelser og tilgang.
 

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add('js');</script>
+<title>Hvad er TRX? Guide til TRX-træning | Vinnie Davida Søndergaard</title>
+<link rel="canonical" href="https://vinnie-davida-sondergaard.dk/workout/hvad-er-trx/">
+<meta name="description" content="Hvad er TRX, og hvilken effekt har træningen? Lær hvordan slyngetræning med egen kropsvægt virker, og prøv det udendørs ved vandet i København.">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" href="../../assets/images/source/favicon.png">
+<link rel="apple-touch-icon" href="../../assets/images/source/favicon.png">
+<meta name="theme-color" content="#080d12">
+
+<!-- Open Graph -->
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Vinnie Davida Søndergaard">
+<meta property="og:locale" content="da_DK">
+<meta property="og:title" content="Hvad er TRX? Guide til TRX-træning | Vinnie Davida Søndergaard">
+<meta property="og:description" content="Hvad er TRX, og hvilken effekt har træningen? Lær hvordan slyngetræning med egen kropsvægt virker, og prøv det udendørs ved vandet i København.">
+<meta property="og:url" content="https://vinnie-davida-sondergaard.dk/workout/hvad-er-trx/">
+<meta property="og:image" content="https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hvad er TRX? Guide til TRX-træning | Vinnie Davida Søndergaard">
+<meta name="twitter:description" content="Hvad er TRX, og hvilken effekt har træningen? Lær hvordan slyngetræning med egen kropsvægt virker, og prøv det udendørs ved vandet i København.">
+<meta name="twitter:image" content="https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg">
+<!-- Preload the hero photo (a CSS background, otherwise discovered late) — the LCP element. -->
+<link rel="preload" as="image" href="../../assets/images/source/split-trx.webp" fetchpriority="high">
+<!-- Self-hosted variable fonts (see @font-face in tokens.css). -->
+<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/oswald-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="../../assets/fonts/worksans-latin.woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/tokens.css">
+<style>
+  /* Workout tone: bold, dark, energetic, punchy */
+  body { background: var(--c-near-black); color: #e9ece6; }
+  h1, h2, h3 { color: #fff; text-transform: uppercase; letter-spacing: .01em; }
+
+  .hero { position: relative; min-height: 70vh; display: flex; align-items: flex-end;
+    background: url('../../assets/images/source/split-trx.webp') center/cover; }
+  .hero::after { content:""; position:absolute; inset:0;
+    background: linear-gradient(180deg, rgba(8,13,18,.6) 0%, rgba(8,13,18,.45) 40%, rgba(8,13,18,.95) 100%); }
+  .hero .wrap { position: relative; z-index: 1; padding-bottom: 56px; padding-top: 120px; }
+  .hero h1 { font-size: clamp(40px, 7.5vw, 88px); font-weight: 700; line-height: .95; margin-bottom: 20px; }
+  .hero p { font-size: 19px; max-width: 54ch; color: #d4d8d0; margin-bottom: 30px; }
+
+  .crumbs { font-size: 14px; color: #c3c9bd; margin-bottom: 18px; }
+  .crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; }
+  .crumbs li + li::before { content: "›"; margin-right: 6px; color: #8f978c; }
+  .crumbs a { color: var(--c-sage); }
+
+  /* Long-form guide copy */
+  .guide .wrap { max-width: 760px; }
+  .guide h2 { font-size: clamp(26px,3.6vw,40px); margin: 0 0 18px; }
+  .guide h3 { font-size: 20px; margin: 28px 0 8px; }
+  .guide p, .guide li { font-size: 18px; color: #c3c9bd; }
+  .guide p + p { margin-top: 14px; }
+  .guide ul { margin: 14px 0 0; padding-left: 22px; display: grid; gap: 8px; }
+  .guide strong { color: #fff; }
+  .guide a { color: var(--c-sage); }
+  .guide.alt { background: #11181f; }
+
+  .guide figure { margin: 34px 0 0; border-radius: 8px; overflow: hidden; aspect-ratio: 16/9;
+    border: 1px solid #1c252c; background: #11181f; }
+  .guide figure img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  .facts { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit,minmax(160px,1fr)); margin-top: 26px; }
+  .facts div { border: 1px solid #2c3f46; border-radius: 8px; padding: 20px; background: #11181f; }
+  .facts .n { font-family: var(--font-head); font-weight: 700; font-size: 32px; line-height: 1; color: #fff; }
+  .facts .l { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; font-weight: 600; color: var(--c-sage); margin-top: 6px; }
+
+  .related { margin-top: 18px; }
+
+  .signup { text-align: center; background: #11181f; }
+  .signup h2 { font-size: clamp(30px,5vw,52px); }
+  .signup p { color:#c3c9bd; max-width: 46ch; margin: 0 auto 30px; font-size: 17px; }
+
+  /* Workout tone: dark, bold top-nav over the hero; near-black footer */
+  .site-nav { --nav-bg: rgba(8,13,18,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
+  .site-footer { --foot-bg: var(--c-near-black); --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #1c252c; }
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/hvad-er-trx/#webpage",
+      "url": "https://vinnie-davida-sondergaard.dk/workout/hvad-er-trx/",
+      "name": "Hvad er TRX? Guide til TRX-træning | Vinnie Davida Søndergaard",
+      "description": "Hvad er TRX, og hvilken effekt har træningen? Lær hvordan slyngetræning med egen kropsvægt virker, og prøv det udendørs ved vandet i København.",
+      "isPartOf": {
+        "@id": "https://vinnie-davida-sondergaard.dk/#website"
+      },
+      "inLanguage": "da-DK",
+      "about": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx"
+      },
+      "author": {
+        "@id": "https://vinnie-davida-sondergaard.dk/#person"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg"
+      },
+      "breadcrumb": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/hvad-er-trx/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/hvad-er-trx/#faq"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/hvad-er-trx/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Forside",
+          "item": "https://vinnie-davida-sondergaard.dk/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Workout",
+          "item": "https://vinnie-davida-sondergaard.dk/workout/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Hvad er TRX?"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://vinnie-davida-sondergaard.dk/workout/hvad-er-trx/#faq",
+      "isPartOf": {
+        "@id": "https://vinnie-davida-sondergaard.dk/workout/hvad-er-trx/#webpage"
+      },
+      "inLanguage": "da-DK",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Hvad står TRX for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "TRX står for Total Resistance eXercise. Det er et sæt justerbare stropper, som du hænger op og træner i med din egen kropsvægt. Mange kalder det også slyngetræning eller suspensionstræning."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Skal jeg være stærk for at begynde på TRX?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Nej. Du styrer selv belastningen med din vinkel og din fodstilling, så den samme øvelse kan gøres let eller hård. Jeg viser dig, hvordan du finder det rigtige niveau for dig."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvor lang tid varer et TRX-hold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Et hold varer 60 minutter. Vi kommer igennem styrke, puls, balance og teknik, og vi slutter altid af med afspænding."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvor foregår TRX-træningen i København?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Vi træner udendørs på bryggen lige ved vandet i København. Du får de praktiske detaljer, når du har tilmeldt dig et hold."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hvordan betaler jeg for TRX-træningen?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Du kan vælge mellem et klippekort og et abonnement. Et klippekort kan også gives som gave."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<!-- Umami analytics (self-hosted, cookieless — stores nothing on the visitor's
+     device, so it runs without consent and is unaffected by the cookie banner). -->
+<!-- Umami analytics: production-hostname guard — local dev (localhost/127.0.0.1/preview domains) never reports to the vinnie-davida-sondergaard.dk production site. -->
+<script>
+(function(){var H="vinnie-davida-sondergaard.dk",d=document;if(location.hostname===H||location.hostname==="www."+H){var s=d.createElement("script");s.src="https://umami.robert-jensen.dk/script.js";s.defer=true;s.dataset.websiteId="a69e5bab-fe9e-46c9-9f9f-39545f3791a4";s.dataset.performance="true";d.head.appendChild(s);}})();
+</script>
+</head>
+<body class="focus-workout">
+  <!-- CANONICAL SHARED TOP-NAV (sub-sites) — see .site-nav in tokens.css. -->
+  <nav class="site-nav">
+    <a class="brand" href="../../" aria-label="Vinnie Davida Søndergaard — forside">
+      <img src="../../assets/images/logo-wordmark.png" alt="Vinnie Davida Søndergaard" width="95" height="30" fetchpriority="high">
+    </a>
+    <button class="nav-toggle" type="button" aria-label="Åbn menu" aria-expanded="false" aria-controls="primary-nav">
+      <span class="bars" aria-hidden="true"></span>
+    </button>
+    <div class="nav-links" id="primary-nav">
+      <a href="../../">Forside</a>
+      <a href="../../klinik/">Klinik</a>
+      <a href="../../workout/" class="is-current">Workout</a>
+      <a href="../../people-performance/">People &amp; Performance</a>
+      <a href="../../om/">Om</a>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="Brødkrumme">
+        <ol>
+          <li><a href="../../">Forside</a></li>
+          <li><a href="../">Workout</a></li>
+          <li aria-current="page">Hvad er TRX?</li>
+        </ol>
+      </nav>
+      <span class="kicker">Guide til TRX-træning</span>
+      <h1>Hvad er TRX?</h1>
+      <p>To stropper, din egen kropsvægt og tyngdekraften. Her forklarer jeg, hvad TRX er, hvordan det virker, og hvorfor jeg elsker at træne det udendørs ved vandet i København.</p>
+      <a class="btn" href="../#signup">Tilmeld dig et hold</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="section guide">
+      <div class="wrap">
+        <h2>TRX kort fortalt</h2>
+        <p>TRX står for <strong>Total Resistance eXercise</strong>. Det er et sæt justerbare stropper med håndtag, som hænger fra et fast punkt. Du holder i håndtagene eller sætter fødderne i dem, og så bruger du din egen kropsvægt som modstand. På dansk kalder mange det slyngetræning eller suspensionstræning.</p>
+        <p>Konceptet blev udviklet af den tidligere amerikanske Navy SEAL Randy Hetrick i slutningen af 1990'erne. Han skulle holde sig i form på missioner uden et træningscenter i nærheden og byggede de første stropper af et kampsportsbælte og faldskærmsremme. Siden er TRX blevet et fast værktøj hos både fysioterapeuter, idrætsfolk og helt almindelige motionister.</p>
+      </div>
+    </section>
+
+    <section class="section guide alt">
+      <div class="wrap">
+        <h2>Sådan styrer du belastningen</h2>
+        <p>Det smarte ved TRX er, at du selv bestemmer, hvor hårdt det er, uden at skifte vægte. Det handler om to ting: <strong>vinkel</strong> og <strong>fodstilling</strong>.</p>
+        <ul>
+          <li><strong>Vinklen:</strong> Jo mere du læner dig mod jorden, jo mere af din kropsvægt skal du løfte. Står du næsten oprejst, er øvelsen let.</li>
+          <li><strong>Fodstillingen:</strong> En bred fodstilling giver mere støtte. Samler du fødderne eller står på ét ben, skal kroppen arbejde mere for at holde balancen.</li>
+          <li><strong>Tempoet:</strong> Langsomme bevægelser og små pauser i den svære position gør øvelsen tungere, uden at du flytter dig en centimeter.</li>
+        </ul>
+        <p>Derfor kan to personer med helt forskelligt niveau lave den samme øvelse side om side. Ét skridt frem eller tilbage, og belastningen passer. Vil du se konkrete eksempler, så læs mine <a href="../trx-oevelser/">TRX-øvelser</a>.</p>
+      </div>
+    </section>
+
+    <section class="section guide">
+      <div class="wrap">
+        <h2>Effekten af TRX-træning</h2>
+        <p>TRX er funktionel træning. Du træner bevægelser frem for enkelte muskler, og hele kroppen arbejder sammen. Det er det, jeg oplever, mine deltagere får mest ud af:</p>
+        <ul>
+          <li><strong>En stærk core:</strong> Fordi du hænger i stropperne, skal mave, ryg og hofter hele tiden holde kroppen stabil.</li>
+          <li><strong>Styrke i hele kroppen:</strong> Træk, pres, squat og udfald med din egen kropsvægt, som du kan skrue op og ned for.</li>
+          <li><strong>Balance og koordination:</strong> Stropperne giver efter, så kroppen lærer at reagere og finde sin midte.</li>
+          <li><strong>Bevægelighed:</strong> Mange øvelser arbejder i store bevægeudslag, og stropperne kan støtte dig, mens du strækker ud.</li>
+          <li><strong>Skånsomt for leddene:</strong> Der er ingen tunge stænger eller hop, med mindre du selv vælger det, og du kan altid gøre øvelsen lettere.</li>
+        </ul>
+        <p>Har du en skade eller skavanker, så fortæl mig det, inden vi starter. Så tilpasser vi øvelserne sammen.</p>
+        <figure>
+          <img src="../../assets/images/workout-udendoers-1.webp"
+               srcset="../../assets/images/workout-udendoers-1-760.webp 760w,
+                       ../../assets/images/workout-udendoers-1.webp 1500w"
+               sizes="(max-width: 800px) calc(100vw - 40px), 760px" alt="Deltagere træner TRX i stropper på bryggen ved vandet i København" loading="lazy" width="1500" height="844">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section guide alt">
+      <div class="wrap">
+        <h2>Hvorfor TRX udendørs ved vandet?</h2>
+        <p>Jeg træner mine hold på bryggen lige ved vandet i København, og det er der en grund til. Frisk luft, lys og udsigt giver en helt anden energi end fire vægge og et spejl. Man går derfra med både trætte muskler og et klart hoved.</p>
+        <!-- TODO(vinnie): exact meeting point / address on bryggen -->
+        <p>TRX er også perfekt til udendørs træning, fordi udstyret er let og hurtigt at sætte op. Vi har ikke brug for et træningscenter, kun et solidt ophæng og lidt plads til at bevæge os. Vil du vide, hvordan du klæder dig på, når det bliver koldt, så læs om <a href="../udendoers-traening-om-vinteren/">udendørs træning om vinteren</a>.</p>
+        <!-- TODO(vinnie): confirm whether the hold trains all year / in all weather, and whether TRX equipment is provided -->
+        <figure>
+          <img src="../../assets/images/workout-udendoers-3.webp"
+               srcset="../../assets/images/workout-udendoers-3-760.webp 760w,
+                       ../../assets/images/workout-udendoers-3.webp 1500w"
+               sizes="(max-width: 800px) calc(100vw - 40px), 760px" alt="Udendørs TRX-hold i gang ved havnen under åben himmel" loading="lazy" width="1500" height="844">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section guide">
+      <div class="wrap">
+        <h2>Sådan foregår et TRX-hold hos mig</h2>
+        <p>Et hold varer en time, og vi er højst 12 deltagere. Det betyder, at jeg kan se hver enkelt og rette teknikken, så du træner sikkert og får mest muligt ud af tiden.</p>
+        <div class="facts">
+          <div><div class="n">60</div><div class="l">minutter</div></div>
+          <div><div class="n">12</div><div class="l">pladser pr. hold</div></div>
+          <div><div class="n">3</div><div class="l">hold om ugen</div></div>
+        </div>
+        <ul>
+          <li><strong>Styrke:</strong> Vi bygger øvelserne op, så hele kroppen bliver udfordret.</li>
+          <li><strong>Puls:</strong> Intervaller, der får hjertet op i tempo.</li>
+          <li><strong>Balance:</strong> Øvelser, hvor kroppen skal finde sin stabilitet.</li>
+          <li><strong>Teknik:</strong> Jeg guider dig, så bevægelserne sidder rigtigt.</li>
+          <li><strong>Afspænding:</strong> Vi slutter altid af med ro, så kroppen kan lande.</li>
+        </ul>
+        <p>Holdene ligger mandag kl. 06:30, onsdag kl. 17:00 og lørdag kl. 09:00. Snart starter jeg også et nyt hold i funktionel styrke. Er du ny, så læs min guide til <a href="../trx-for-begyndere/">TRX for begyndere</a>.</p>
+        <!-- TODO(vinnie): confirm who the hold suits (beginners, age range) -->
+        <p>Du kan træne på <a href="../klippekort-og-abonnement/">klippekort eller abonnement</a>, og et klippekort er også en god gave. Har kroppen brug for mere end træning, tilbyder jeg også <a href="../../klinik/">fysiurgisk massage i min klinik</a>.</p>
+        <!-- TODO(vinnie): prices, number of clips and subscription terms -->
+      </div>
+    </section>
+
+    <section class="section guide alt">
+      <div class="wrap">
+        <h2>Ofte stillede spørgsmål om TRX</h2>
+        <h3>Hvad står TRX for?</h3>
+        <p>TRX står for Total Resistance eXercise. Det er et sæt justerbare stropper, som du hænger op og træner i med din egen kropsvægt. Mange kalder det også slyngetræning eller suspensionstræning.</p>
+        <h3>Skal jeg være stærk for at begynde på TRX?</h3>
+        <p>Nej. Du styrer selv belastningen med din vinkel og din fodstilling, så den samme øvelse kan gøres let eller hård. Jeg viser dig, hvordan du finder det rigtige niveau for dig.</p>
+        <h3>Hvor lang tid varer et TRX-hold?</h3>
+        <p>Et hold varer 60 minutter. Vi kommer igennem styrke, puls, balance og teknik, og vi slutter altid af med afspænding.</p>
+        <h3>Hvor foregår TRX-træningen i København?</h3>
+        <p>Vi træner udendørs på bryggen lige ved vandet i København. Du får de praktiske detaljer, når du har tilmeldt dig et hold.</p>
+        <!-- TODO(vinnie): exact meeting point, then add it to this answer and to the FAQPage schema -->
+        <h3>Hvordan betaler jeg for TRX-træningen?</h3>
+        <p>Du kan vælge mellem et klippekort og et abonnement. Et klippekort kan også gives som gave.</p>
+        <p class="related">Læs mere: <a href="../trx-oevelser/">TRX-øvelser</a> · <a href="../trx-for-begyndere/">TRX for begyndere</a> · <a href="../udendoers-traening-om-vinteren/">Træning om vinteren</a> · <a href="../klippekort-og-abonnement/">Klippekort og abonnement</a></p>
+      </div>
+    </section>
+
+    <section class="section signup">
+      <div class="wrap">
+        <h2>Prøv TRX ved vandet</h2>
+        <p>Der er kun 12 pladser på hvert hold. Find et hold, der passer dig, og sikr dig en plads.</p>
+        <a class="btn" href="../#signup">Tilmeld dig et hold</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- CANONICAL SHARED FOOTER — identical across all pages (see tokens.css). -->
+  <footer class="site-footer">
+    <div class="foot-inner">
+      <div>
+        <p class="foot-brand">Vinnie Davida Søndergaard</p>
+        <p>Jeg er drevet af at udvikle og optimere mennesker — klinik, udendørs træning og People &amp; Performance.</p>
+      </div>
+      <div>
+        <h2 class="foot-head">Kontakt</h2>
+        <p><a href="tel:+4525616000">+45 25 61 60 00</a></p>
+        <p><a href="mailto:vinnie@davida-sondergaard.dk">vinnie@davida-sondergaard.dk</a></p>
+        <p>Vejlegade 12, kld. th.<br>2100 København Ø</p>
+        <p>CVR 30259939</p>
+      </div>
+      <div>
+        <h2 class="foot-head">Følg med</h2>
+        <div class="social">
+          <a href="https://www.linkedin.com/search/results/all/?keywords=Vinnie%20Davida%20S%C3%B8ndergaard" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.facebook.com/lifepoweredthroughinside" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/vinnie_davida_sondergaard" target="_blank" rel="noopener">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="foot-base">
+      <div class="foot-legal">
+        <a href="../../privatlivspolitik.html">Privatlivspolitik</a>
+        <a href="../../cookie-politik.html">Cookie-politik</a>
+      </div>
+      © <span id="year">2026</span> Vinnie Davida Søndergaard · CVR 30259939
+      <span class="foot-credit">Bygget af <a href="https://www.12f.dk/" target="_blank" rel="noopener">12F</a></span>
+    </div>
+  </footer>
+  <script src="../../assets/js/nav.js" defer></script>
+  <script src="../../assets/js/reveal.js" defer></script>
+  <script src="../../assets/js/cookie.js" data-path-prefix="../../" defer></script>
+</body>
+</html>
