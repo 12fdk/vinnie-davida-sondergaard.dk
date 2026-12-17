@@ -14,7 +14,7 @@ testing designs here.
 ## 1. Brand
 
 - **Name:** Vinnie Davida Søndergaard
-- **Tagline / hero headline:** *"Jeg er drevet af at udvikle og optimere mennesker."*
+- **Tagline / hero headline:** *"Hele mennesket. Hele potentialet."* (body: *"Jeg er drevet af at udvikle mennesker gennem en ærlig, faglig og helhedsorienteret tilgang …"*)
 - **Sub-tagline:** *"Jeg har en ærlig, nysgerrig og helhedsorienteret tilgang, der vægter balancen mellem performance, trivsel og sundhed – både fysisk og mentalt."*
 - **Core philosophy:** *"Den maskuline og feminine kraft er noget vi alle besidder. Når du finder modet til at balancere de to sider, vil du og din organisation performe og trives på en ny, sund og stærk måde."*
 - **Concept / sub-brand:** **MiBo Gold** (the method).
