@@ -133,7 +133,7 @@ Work Sans (available on Google Fonts).
 
 ### Key messaging blocks
 - **Det hele starter med mennesket** — *"Udvikling, vækst og sundhed i en organisation kræver trivsel og motivation hele vejen rundt. Hvis ikke du som leder kender dig selv og kan mærke dig selv, kan du heller ikke mærke dine medarbejdere – og dermed heller ikke lede og motivere dem i en sund og stærk retning for dem og for virksomheden."*
-- **Tilbage til styrke og balance** — *"Jeg hjælper også dig og din organisation med genopbygning og restitution efter stress eller sygdom. Det er i bund og grund også en toppræstation at lære sig selv at kende på en ny måde, og måske bygge sig selv op fra bunden."*
+- **Tilbage til styrke, balance og ro** — *"Jeg hjælper også dig og din organisation med genopbygning og restitution efter stress eller sygdom. Det er i bund og grund også en toppræstation at lære sig selv at kende på en ny måde, og måske bygge sig selv op fra bunden."*
 
 ### Blog themes
 Fysisk og mental balance · Helhed og autenticitet · Performanceoptimering · Styrk din feminine kraft
