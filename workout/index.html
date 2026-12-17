@@ -11,7 +11,7 @@
 <!-- Favicon -->
 <link rel="icon" type="image/png" href="../assets/images/source/favicon.png">
 <link rel="apple-touch-icon" href="../assets/images/source/favicon.png">
-<meta name="theme-color" content="#080d12">
+<meta name="theme-color" content="#172320">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -37,13 +37,13 @@
 <link rel="stylesheet" href="../assets/css/tokens.css">
 <style>
   /* Workout tone: bold, dark, energetic, punchy */
-  body { background: var(--c-near-black); color: #e9ece6; }
+  body { background: #172320; color: #e9ece6; }
   h1, h2, h3 { color: #fff; text-transform: uppercase; letter-spacing: .01em; }
 
   .hero { position: relative; min-height: 92vh; display: flex; align-items: flex-end;
     background: url('../assets/images/source/split-trx.webp') center/cover; }
   .hero::after { content:""; position:absolute; inset:0;
-    background: linear-gradient(180deg, rgba(8,13,18,.55) 0%, rgba(8,13,18,.35) 40%, rgba(8,13,18,.95) 100%); }
+    background: linear-gradient(180deg, rgba(23,35,32,.55) 0%, rgba(23,35,32,.35) 40%, rgba(23,35,32,.95) 100%); }
   .hero .wrap { position: relative; z-index: 1; padding-bottom: 64px; padding-top: 120px; }
   .hero h1 { font-size: clamp(44px, 9vw, 104px); font-weight: 700; line-height: .92; margin-bottom: 20px; }
   .hero p { font-size: 19px; max-width: 50ch; color: #d4d8d0; margin-bottom: 30px; }
@@ -63,7 +63,7 @@
   .outdoor .section-head p { font-size: 17px; color: #c3c9bd; margin-top: 14px; max-width: 60ch; }
   .outdoor-grid { display: grid; gap: 14px; grid-template-columns: repeat(3, 1fr); margin-top: 34px; }
   .outdoor-grid figure { margin: 0; border-radius: 8px; overflow: hidden; aspect-ratio: 4/3;
-    border: 1px solid #1c252c; background: #11181f; }
+    border: 1px solid #2a3a36; background: #1f2d29; }
   .outdoor-grid img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .5s ease; }
   .outdoor-grid figure:hover img { transform: scale(1.05); }
   @media (max-width: 680px){ .outdoor-grid { grid-template-columns: 1fr; } }
@@ -79,14 +79,14 @@
     background: var(--c-sage); color: var(--c-near-black); }
   .class-type-head .lead { flex-basis: 100%; color:#c3c9bd; font-size: 16px; max-width: 60ch; margin: 0; }
   .class-type .slots { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); }
-  .slot { border: 1px solid #2c3f46; border-radius: 8px; padding: 26px; background: #11181f; }
+  .slot { border: 1px solid #2c3f46; border-radius: 8px; padding: 26px; background: #1f2d29; }
   .slot .day { font-family: var(--font-head); font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--c-sage); }
   .slot .time { font-family: var(--font-head); font-size: 30px; color:#fff; margin: 4px 0; }
   .slot .spots { font-size: 14px; color:#8f978c; }
 
   /* Per-slot capacity indicator (static mock numbers) */
   .slot .capacity { margin-top: 14px; display: grid; gap: 8px; }
-  .slot .cap-bar { height: 7px; border-radius: 999px; background: #1c252c; overflow: hidden; }
+  .slot .cap-bar { height: 7px; border-radius: 999px; background: #2a3a36; overflow: hidden; }
   .slot .cap-fill { display: block; height: 100%; border-radius: 999px; background: var(--c-sage); }
   .slot .cap-fill--low { background: #e6b450; }       /* nearly full — amber */
   .slot .cap-fill--full { background: #c4554d; }      /* sold out — red */
@@ -97,20 +97,13 @@
   .slot.is-full { opacity: .55; }
   .slot.is-full .time { color: #8f978c; }
 
-  /* "Kommer snart" type: visually de-emphasized. */
-  .class-type.is-coming { opacity: .75; }
-  .class-type.is-coming .class-type-head { border-bottom-color: #1c252c; }
-  .class-type.is-coming .badge { background: transparent; color: var(--c-sage);
-    border: 1px solid #3a4d55; }
-  .class-type.is-coming .lead { color:#a8b0a4; }
-
-  .related { border-top: 1px solid #1c252c; }
+  .related { border-top: 1px solid #2a3a36; }
  .related .wrap { max-width: 760px; }
  .related h2 { font-size: 24px; }
  .related ul { padding-left: 1.2em; color: #c3c9bd; }
  .related li { margin-bottom: 8px; }
  .related a { color: var(--c-sage); }
- .signup { text-align: center; background: #11181f; }
+ .signup { text-align: center; background: #1f2d29; }
   .signup h2 { font-size: clamp(30px,5vw,52px); }
   .signup p { color:#c3c9bd; max-width: 46ch; margin: 0 auto 30px; font-size: 17px; }
   /* Signup form: constrain width, left-align fields within the centered section */
@@ -119,16 +112,16 @@
   .signup select { color: var(--field-fg); }
   /* Static confirmation/success panel (toggled visual-only) */
   .signup-success { max-width: 620px; margin: 0 auto; padding: 40px 30px;
-    background: #11181f; border: 1px solid var(--c-sage); border-radius: 8px; text-align: center; }
+    background: #1f2d29; border: 1px solid var(--c-sage); border-radius: 8px; text-align: center; }
   .signup-success-mark { width: 56px; height: 56px; margin: 0 auto 18px; border-radius: 999px;
     display: grid; place-items: center; background: var(--c-sage); color: var(--c-near-black);
     font-family: var(--font-head); font-weight: 700; font-size: 30px; line-height: 1; }
   .signup-success h3 { font-size: clamp(22px,3vw,30px); margin-bottom: 12px; }
   .signup-success p { margin-bottom: 26px; }
 
-  /* Workout tone: dark, bold top-nav over the hero; near-black footer */
-  .site-nav { --nav-bg: rgba(8,13,18,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
-  .site-footer { --foot-bg: var(--c-near-black); --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #1c252c; }
+  /* Workout tone: dark, bold top-nav over the hero; dark green footer */
+  .site-nav { --nav-bg: rgba(23,35,32,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
+  .site-footer { --foot-bg: #172320; --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #2a3a36; }
 </style>
 
 <!-- Structured data (#23): the outdoor TRX class as an offered service. -->
@@ -141,7 +134,7 @@
       "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx",
       "serviceType": "Udendørs TRX & funktionel holdtræning",
       "name": "Udendørs TRX",
-      "description": "TRX og funktionel træning under åben himmel lige ved vandet — styrke, puls, balance og teknik, med afsluttende afspænding. Maks 12 pladser pr. hold.",
+      "description": "TRX og funktionel træning lige ved vandet — styrke, puls, balance og teknik. Grundig opvarmning og afsluttende afspænding. Altid høj kvalitet og godt humør. Maks 12 pladser pr. hold.",
       "url": "https://vinnie-davida-sondergaard.dk/workout/",
       "image": "https://vinnie-davida-sondergaard.dk/assets/images/source/split-trx.jpg",
       "areaServed": {
@@ -254,7 +247,7 @@
     <div class="wrap">
       <span class="kicker">Udendørs holdtræning</span>
       <h1>Træn under<br>åben himmel</h1>
-      <p>TRX og funktionel træning lige ved vandet — styrke, puls, balance og teknik. Høj kvalitet, godt humør og afsluttende afspænding.</p>
+      <p>TRX og funktionel træning lige ved vandet — altid høj kvalitet, sved på panden og godt humør.</p>
       <a class="btn" href="#signup">Tilmeld dig nu</a>
     </div>
   </header>
@@ -312,13 +305,13 @@
         <header class="class-type-head">
           <h3>Udendørs TRX</h3>
           <span class="badge">12 pladser pr. hold</span>
-          <p class="lead">TRX og funktionel træning lige ved vandet — styrke, puls, balance og teknik, med afsluttende afspænding.</p>
+          <p class="lead">TRX og funktionel træning lige ved vandet — styrke, puls, balance og teknik. Grundig opvarmning og afsluttende afspænding. Altid høj kvalitet og godt humør.</p>
         </header>
         <!-- Capacity numbers below are STATIC MOCK values (non-functional). -->
         <div class="slots">
           <div class="slot">
             <div class="day">Mandag</div>
-            <div class="time">06:30</div>
+            <div class="time">17.30–18.30</div>
             <div class="capacity">
               <div class="cap-bar" role="img" aria-label="2 af 12 pladser tilbage">
                 <span class="cap-fill cap-fill--low" style="width:83%"></span>
@@ -326,19 +319,9 @@
               <div class="spots"><strong>2</strong> af 12 pladser tilbage</div>
             </div>
           </div>
-          <div class="slot">
-            <div class="day">Onsdag</div>
-            <div class="time">17:00</div>
-            <div class="capacity">
-              <div class="cap-bar" role="img" aria-label="7 af 12 pladser tilbage">
-                <span class="cap-fill" style="width:42%"></span>
-              </div>
-              <div class="spots"><strong>7</strong> af 12 pladser tilbage</div>
-            </div>
-          </div>
           <div class="slot is-full" aria-disabled="true">
             <div class="day">Lørdag</div>
-            <div class="time">09:00</div>
+            <div class="time">10.00–11.00</div>
             <div class="capacity">
               <div class="cap-bar" role="img" aria-label="Fuldt booket">
                 <span class="cap-fill cap-fill--full" style="width:100%"></span>
@@ -347,15 +330,6 @@
             </div>
           </div>
         </div>
-      </article>
-
-      <!-- CLASS TYPE (placeholder): proves extensibility — no slots until launch. -->
-      <article class="class-type is-coming reveal">
-        <header class="class-type-head">
-          <h3>Funktionel styrke</h3>
-          <span class="badge">Kommer snart</span>
-          <p class="lead">Et nyt udendørs holdformat med fokus på rå styrke og bevægelighed. Hold dig opdateret — datoer følger snart.</p>
-        </header>
       </article>
 
     </div>
@@ -405,9 +379,8 @@
             <select id="su-hold" name="hold">
               <option value="" selected>Vælg et hold…</option>
               <optgroup label="Udendørs TRX">
-                <option value="ma-0630">Mandag 06:30 — 2 pladser tilbage</option>
-                <option value="on-1700">Onsdag 17:00 — 7 pladser tilbage</option>
-                <option value="lo-0900" disabled>Lørdag 09:00 — FULDT BOOKET</option>
+                <option value="ma-1730">Mandag 17.30–18.30 — 2 pladser tilbage</option>
+                <option value="lo-1000" disabled>Lørdag 10.00–11.00 — FULDT BOOKET</option>
               </optgroup>
             </select>
           </div>

@@ -11,7 +11,7 @@
 <!-- Favicon -->
 <link rel="icon" type="image/png" href="../../assets/images/source/favicon.png">
 <link rel="apple-touch-icon" href="../../assets/images/source/favicon.png">
-<meta name="theme-color" content="#080d12">
+<meta name="theme-color" content="#172320">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -33,11 +33,11 @@
 <link rel="stylesheet" href="../../assets/css/tokens.css">
 <style>
   /* Workout tone: bold, dark, energetic, punchy */
-  body { background: var(--c-near-black); color: #e9ece6; }
+  body { background: #172320; color: #e9ece6; }
   h1, h2, h3 { color: #fff; text-transform: uppercase; letter-spacing: .01em; }
   a { color: var(--c-sage); }
 
-  .hero { padding: 150px 0 64px; background: linear-gradient(180deg, #11181f 0%, var(--c-near-black) 100%); }
+  .hero { padding: 150px 0 64px; background: linear-gradient(180deg, #1f2d29 0%, #172320 100%); }
   .crumbs { font-size: 14px; color: #8f978c; margin-bottom: 22px; }
   .crumbs a { color: #c3c9bd; }
   .hero h1 { font-size: clamp(40px, 7vw, 80px); font-weight: 700; line-height: .95; margin-bottom: 20px; }
@@ -52,7 +52,7 @@
 
   /* Two options side by side */
   .compare { display: grid; gap: 16px; grid-template-columns: repeat(2, 1fr); margin-top: 34px; }
-  .option { border: 1px solid #2c3f46; border-radius: 8px; padding: 28px; background: #11181f; }
+  .option { border: 1px solid #2c3f46; border-radius: 8px; padding: 28px; background: #1f2d29; }
   .option h3 { font-size: clamp(22px,3vw,32px); margin-bottom: 6px; }
   .option .tag { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .12em;
     font-size: 13px; color: var(--c-sage); margin-bottom: 16px; display: block; }
@@ -61,9 +61,9 @@
   .option dd { margin: 2px 0 0; color: #c3c9bd; font-size: 16px; }
   @media (max-width: 760px){ .compare { grid-template-columns: 1fr; } }
 
-  .gift { background: #11181f; }
+  .gift { background: #1f2d29; }
   .gift .wrap { display: grid; gap: 40px; grid-template-columns: 1.1fr 1fr; align-items: center; }
-  .gift figure { margin: 0; border-radius: 8px; overflow: hidden; border: 1px solid #1c252c; }
+  .gift figure { margin: 0; border-radius: 8px; overflow: hidden; border: 1px solid #2a3a36; }
   .gift img { width: 100%; height: auto; display: block; }
   @media (max-width: 860px){ .gift .wrap { grid-template-columns: 1fr; } }
 
@@ -76,9 +76,9 @@
   .cta p { color:#c3c9bd; max-width: 50ch; margin: 0 auto 30px; font-size: 17px; }
   .cta .actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
 
-  /* Workout tone: dark, bold top-nav; near-black footer */
-  .site-nav { --nav-bg: rgba(8,13,18,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
-  .site-footer { --foot-bg: var(--c-near-black); --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #1c252c; }
+  /* Workout tone: dark, bold top-nav; dark green footer */
+  .site-nav { --nav-bg: rgba(23,35,32,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
+  .site-footer { --foot-bg: #172320; --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #2a3a36; }
 </style>
 
 <!-- Structured data: prices are unknown, so the offers carry no price. -->
@@ -171,7 +171,7 @@
         {
           "@type": "Question",
           "name": "Kan jeg bruge mit klippekort på alle hold?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Klippekortet er lavet til fleksibilitet: du vælger selv mellem holdene mandag kl. 06:30, onsdag kl. 17:00 og lørdag kl. 09:00, så længe der er ledige pladser. Der er maks 12 pladser pr. hold." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Klippekortet er lavet til fleksibilitet: du vælger selv mellem holdene mandag kl. 17.30–18.30 og lørdag kl. 10.00–11.00, så længe der er ledige pladser. Der er maks 12 pladser pr. hold." }
         },
         {
           "@type": "Question",
@@ -250,7 +250,7 @@
             <dt>Sådan fungerer det</dt>
             <dd>Du bruger et klip, hver gang du træner, og vælger selv hold fra uge til uge.</dd>
             <dt>Hold</dt>
-            <dd>Mandag 06:30, onsdag 17:00 eller lørdag 09:00 — efter ledige pladser.</dd>
+            <dd>Mandag 17.30–18.30 eller lørdag 10.00–11.00 — efter ledige pladser.</dd>
             <dt>Antal klip og gyldighed</dt>
             <!-- TODO(vinnie): antal klip pr. kort og hvor længe kortet er gyldigt -->
             <dd>Kontakt mig for de aktuelle muligheder.</dd>
@@ -290,7 +290,7 @@
       <p>Mit ærlige råd: vælg den form, du rent faktisk kan holde fast i. Den bedste træning er den, du møder op til.</p>
       <ul>
         <li><strong>Vælg klippekort</strong>, hvis du ikke kan love dig selv en fast dag, eller hvis du vil mærke stemningen på holdet, før du binder dig til en rytme.</li>
-        <li><strong>Vælg abonnement</strong>, hvis du ved, at du trives med struktur. En fast aftale med dig selv gør det lettere at komme ud af døren — også en mandag morgen kl. 06:30.</li>
+        <li><strong>Vælg abonnement</strong>, hvis du ved, at du trives med struktur. En fast aftale med dig selv gør det lettere at komme ud af døren — også en mørk mandag aften kl. 17.30.</li>
       </ul>
       <p>Er du ny med TRX, så læs <a href="../hvad-er-trx/">hvad TRX er</a> og mine tips til at komme godt i gang i <a href="../trx-for-begyndere/">TRX for begyndere</a>. Vil du træne lidt hjemme mellem holdene, finder du inspiration i <a href="../trx-oevelser/">TRX-øvelser</a>.</p>
     </div>
@@ -340,7 +340,7 @@
       </details>
       <details>
         <summary>Kan jeg bruge mit klippekort på alle hold?</summary>
-        <p>Klippekortet er lavet til fleksibilitet: du vælger selv mellem holdene mandag kl. 06:30, onsdag kl. 17:00 og lørdag kl. 09:00, så længe der er ledige pladser. Der er maks 12 pladser pr. hold.</p>
+        <p>Klippekortet er lavet til fleksibilitet: du vælger selv mellem holdene mandag kl. 17.30–18.30 og lørdag kl. 10.00–11.00, så længe der er ledige pladser. Der er maks 12 pladser pr. hold.</p>
       </details>
       <details>
         <summary>Kan jeg give et klippekort i gave?</summary>

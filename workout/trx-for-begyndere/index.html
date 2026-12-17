@@ -11,7 +11,7 @@
 <!-- Favicon -->
 <link rel="icon" type="image/png" href="../../assets/images/source/favicon.png">
 <link rel="apple-touch-icon" href="../../assets/images/source/favicon.png">
-<meta name="theme-color" content="#080d12">
+<meta name="theme-color" content="#172320">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
@@ -35,13 +35,13 @@
 <link rel="stylesheet" href="../../assets/css/tokens.css">
 <style>
   /* Workout tone: bold, dark, energetic, punchy */
-  body { background: var(--c-near-black); color: #e9ece6; }
+  body { background: #172320; color: #e9ece6; }
   h1, h2, h3 { color: #fff; text-transform: uppercase; letter-spacing: .01em; }
 
   .hero { position: relative; min-height: 70vh; display: flex; align-items: flex-end;
     background: url('../../assets/images/source/split-trx.webp') center/cover; }
   .hero::after { content:""; position:absolute; inset:0;
-    background: linear-gradient(180deg, rgba(8,13,18,.6) 0%, rgba(8,13,18,.4) 40%, rgba(8,13,18,.95) 100%); }
+    background: linear-gradient(180deg, rgba(23,35,32,.6) 0%, rgba(23,35,32,.4) 40%, rgba(23,35,32,.95) 100%); }
   .hero .wrap { position: relative; z-index: 1; padding-bottom: 56px; padding-top: 120px; }
   .hero h1 { font-size: clamp(40px, 8vw, 88px); font-weight: 700; line-height: .95; margin-bottom: 20px; }
   .hero p { font-size: 19px; max-width: 52ch; color: #d4d8d0; margin-bottom: 30px; }
@@ -56,9 +56,9 @@
   .guide a { color: var(--c-sage); }
   .guide ol, .guide ul { padding-left: 1.2em; display: grid; gap: 10px; margin-top: 14px; }
   .guide li strong { color: #fff; }
-  .guide figure { margin: 30px 0 0; border-radius: 8px; overflow: hidden; border: 1px solid #1c252c; }
+  .guide figure { margin: 30px 0 0; border-radius: 8px; overflow: hidden; border: 1px solid #2a3a36; }
   .guide figure img { width: 100%; height: auto; display: block; }
-  .guide.alt { background: #11181f; }
+  .guide.alt { background: #1f2d29; }
 
   .faq details { border-bottom: 1px solid #2c3f46; padding: 18px 0; }
   .faq summary { cursor: pointer; font-family: var(--font-head); font-size: 20px; color: #fff;
@@ -66,15 +66,15 @@
   .faq summary:focus-visible { outline: 2px solid var(--c-sage); outline-offset: 4px; }
   .faq details p { margin-top: 12px; }
 
-  .signup { text-align: center; background: #11181f; }
+  .signup { text-align: center; background: #1f2d29; }
   .signup h2 { font-size: clamp(30px,5vw,52px); }
   .signup p { color:#c3c9bd; max-width: 50ch; margin: 0 auto 30px; font-size: 17px; }
   .signup .more { margin-top: 30px; font-size: 15px; }
   .signup .more a { color: var(--c-sage); }
 
-  /* Workout tone: dark, bold top-nav over the hero; near-black footer */
-  .site-nav { --nav-bg: rgba(8,13,18,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
-  .site-footer { --foot-bg: var(--c-near-black); --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #1c252c; }
+  /* Workout tone: dark, bold top-nav over the hero; dark green footer */
+  .site-nav { --nav-bg: rgba(23,35,32,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
+  .site-footer { --foot-bg: #172320; --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #2a3a36; }
 </style>
 
 <script type="application/ld+json">
@@ -303,7 +303,7 @@
     <section class="section signup">
       <div class="wrap">
         <h2>Klar til din første time?</h2>
-        <p>Holdene træner mandag kl. 06:30, onsdag kl. 17:00 og lørdag kl. 09:00. Der er kun 12 pladser pr. hold, så skriv dig op i god tid.</p>
+        <p>Holdene træner mandag kl. 17.30–18.30 og lørdag kl. 10.00–11.00. Der er kun 12 pladser pr. hold, så skriv dig op i god tid.</p>
         <a class="btn" href="../#signup">Tilmeld dig et hold</a>
         <p class="more">Læs om <a href="../klippekort-og-abonnement/">klippekort og abonnement</a> – et klippekort kan også gives som gave.</p>
         <!-- TODO(vinnie): Tilføj pris for en prøvetime/første gang, hvis der er en. -->
