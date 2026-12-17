@@ -11,7 +11,7 @@
 <!-- Favicon -->
 <link rel="icon" type="image/png" href="../../assets/images/source/favicon.png">
 <link rel="apple-touch-icon" href="../../assets/images/source/favicon.png">
-<meta name="theme-color" content="#080d12">
+<meta name="theme-color" content="#172320">
 
 <!-- Open Graph -->
 <meta property="og:type" content="article">
@@ -35,13 +35,13 @@
 <link rel="stylesheet" href="../../assets/css/tokens.css">
 <style>
   /* Workout tone: bold, dark, energetic, punchy */
-  body { background: var(--c-near-black); color: #e9ece6; }
+  body { background: #172320; color: #e9ece6; }
   h1, h2, h3 { color: #fff; text-transform: uppercase; letter-spacing: .01em; }
 
   .hero { position: relative; min-height: 62vh; display: flex; align-items: flex-end;
     background: url('../../assets/images/source/split-trx.webp') center/cover; }
   .hero::after { content:""; position:absolute; inset:0;
-    background: linear-gradient(180deg, rgba(8,13,18,.6) 0%, rgba(8,13,18,.45) 40%, rgba(8,13,18,.96) 100%); }
+    background: linear-gradient(180deg, rgba(23,35,32,.6) 0%, rgba(23,35,32,.45) 40%, rgba(23,35,32,.96) 100%); }
   .hero .wrap { position: relative; z-index: 1; padding-bottom: 56px; padding-top: 120px; }
   .hero h1 { font-size: clamp(38px, 7vw, 80px); font-weight: 700; line-height: .95; margin-bottom: 20px; }
   .hero p { font-size: 19px; max-width: 56ch; color: #d4d8d0; }
@@ -57,7 +57,7 @@
 
   .exercises .section-head p { font-size: 17px; color: #c3c9bd; margin-top: 14px; max-width: 60ch; }
   .ex-list { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); }
-  .ex { border: 1px solid #2c3f46; border-radius: 8px; padding: 26px; background: #11181f; }
+  .ex { border: 1px solid #2c3f46; border-radius: 8px; padding: 26px; background: #1f2d29; }
   .ex h3 { font-size: clamp(22px,2.6vw,28px); margin-bottom: 6px; }
   .ex h3 .num { color: var(--c-sage); margin-right: 8px; }
   .ex .trains { font-size: 14px; text-transform: uppercase; letter-spacing: .1em; color: var(--c-sage);
@@ -70,7 +70,7 @@
   @media (max-width: 400px){ .ex-list { grid-template-columns: 1fr; } }
 
   .photo-wrap { max-width: 808px; margin-top: 0; margin-bottom: 0; }
-  .photo { margin: 0; border-radius: 8px; overflow: hidden; border: 1px solid #1c252c; background: #11181f; }
+  .photo { margin: 0; border-radius: 8px; overflow: hidden; border: 1px solid #2a3a36; background: #1f2d29; }
   .photo img { width: 100%; height: auto; display: block; }
 
   .program table { width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 16px; }
@@ -79,15 +79,15 @@
   .program th, .program td { text-align: left; padding: 12px 10px; border-bottom: 1px solid #2c3f46; color: #d4d8d0; }
   .program th { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .06em; color: #fff; font-weight: 600; }
 
-  .cta { text-align: center; background: #11181f; }
+  .cta { text-align: center; background: #1f2d29; }
   .cta h2 { font-size: clamp(30px,5vw,52px); margin-bottom: 16px; }
   .cta p { color:#c3c9bd; max-width: 52ch; margin: 0 auto 30px; font-size: 17px; }
   .related { list-style: none; padding: 0; margin: 34px auto 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 22px; }
   .related a { color: var(--c-sage); text-decoration: underline; text-underline-offset: 3px; }
 
-  /* Workout tone: dark, bold top-nav over the hero; near-black footer */
-  .site-nav { --nav-bg: rgba(8,13,18,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
-  .site-footer { --foot-bg: var(--c-near-black); --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #1c252c; }
+  /* Workout tone: dark, bold top-nav over the hero; dark green footer */
+  .site-nav { --nav-bg: rgba(23,35,32,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
+  .site-footer { --foot-bg: #172320; --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #2a3a36; }
 </style>
 
 <script type="application/ld+json">
