@@ -128,7 +128,7 @@ Work Sans (available on Google Fonts).
 - **8-ugers forløb** — *"Jeg skræddersyr altid mine forløb, da udgangspunkt, ressourcer og rammer altid er forskellig. 8-ugers forløb har jeg god erfaring med, men det kan tilrettelægges kortere eller længere."*
 - **Workshops & foredrag** — performance, well-being and self-leadership focus.
 - **Kropsbehandling** — *"Jeg har altid haft en stor interesse for, hvordan kroppen fungerer, og hvordan vi i et samarbejde kan få den til at fungere endnu bedre på alle niveauer."*
-- **Udendørs TRX holdtræning** — *"Har du lyst til at investere i din sundhed, din styrke og dit immunforsvar? Så kom med under åben himmel, når vi træner TRX og funktionel træning. I smukke omgivelser lige ved vandet guider jeg dig igennem en time med både styrke, puls, balance og teknik… Der er 12 pladser på hvert hold."*
+- **Udendørs TRX holdtræning** — *"Har du lyst til at investere i din sundhed, din styrke og dit immunsystem? Så kom med under åben himmel, når vi træner TRX og funktionel træning. I smukke omgivelser lige ved vandet guider jeg dig igennem en time med både styrke, puls, balance og teknik… Der er 12 pladser på hvert hold."*
 - **BKST og adfærd dyr** — animal behaviour service.
 
 ### Key messaging blocks
