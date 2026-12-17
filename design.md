@@ -128,12 +128,12 @@ Work Sans (available on Google Fonts).
 - **8-ugers forløb** — *"Jeg skræddersyr altid mine forløb, da udgangspunkt, ressourcer og rammer altid er forskellig. 8-ugers forløb har jeg god erfaring med, men det kan tilrettelægges kortere eller længere."*
 - **Workshops & foredrag** — performance, well-being and self-leadership focus.
 - **Kropsbehandling** — *"Jeg har altid haft en stor interesse for, hvordan kroppen fungerer, og hvordan vi i et samarbejde kan få den til at fungere endnu bedre på alle niveauer."*
-- **Udendørs TRX holdtræning** — *"Har du lyst til at investere i din sundhed, din styrke og dit immunforsvar? Så kom med under åben himmel, når vi træner TRX og funktionel træning. I smukke omgivelser lige ved vandet guider jeg dig igennem en time med både styrke, puls, balance og teknik… Der er 12 pladser på hvert hold."*
+- **Udendørs TRX holdtræning** — *"Har du lyst til at investere i din sundhed, din styrke og dit immunsystem? Så kom med under åben himmel, når vi træner TRX og funktionel træning. I smukke omgivelser lige ved vandet guider jeg dig igennem en time med både styrke, puls, balance og teknik… Der er 12 pladser på hvert hold."*
 - **BKST og adfærd dyr** — animal behaviour service.
 
 ### Key messaging blocks
 - **Det hele starter med mennesket** — *"Udvikling, vækst og sundhed i en organisation kræver trivsel og motivation hele vejen rundt. Hvis ikke du som leder kender dig selv og kan mærke dig selv, kan du heller ikke mærke dine medarbejdere – og dermed heller ikke lede og motivere dem i en sund og stærk retning for dem og for virksomheden."*
-- **Tilbage til styrke og balance** — *"Jeg hjælper også dig og din organisation med genopbygning og restitution efter stress eller sygdom. Det er i bund og grund også en toppræstation at lære sig selv at kende på en ny måde, og måske bygge sig selv op fra bunden."*
+- **Tilbage til styrke, balance og ro** — *"Jeg hjælper også dig og din organisation med genopbygning og restitution efter stress eller sygdom. Det er i bund og grund også en toppræstation at lære sig selv at kende på en ny måde, og måske bygge sig selv op fra bunden."*
 
 ### Blog themes
 Fysisk og mental balance · Helhed og autenticitet · Performanceoptimering · Styrk din feminine kraft
