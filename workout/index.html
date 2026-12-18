@@ -82,20 +82,7 @@
   .slot { border: 1px solid #2c3f46; border-radius: 8px; padding: 26px; background: #1f2d29; }
   .slot .day { font-family: var(--font-head); font-weight: 600; text-transform: uppercase; letter-spacing: .1em; color: var(--c-sage); }
   .slot .time { font-family: var(--font-head); font-size: 30px; color:#fff; margin: 4px 0; }
-  .slot .spots { font-size: 14px; color:#8f978c; }
 
-  /* Per-slot capacity indicator (static mock numbers) */
-  .slot .capacity { margin-top: 14px; display: grid; gap: 8px; }
-  .slot .cap-bar { height: 7px; border-radius: 999px; background: #2a3a36; overflow: hidden; }
-  .slot .cap-fill { display: block; height: 100%; border-radius: 999px; background: var(--c-sage); }
-  .slot .cap-fill--low { background: #e6b450; }       /* nearly full — amber */
-  .slot .cap-fill--full { background: #c4554d; }      /* sold out — red */
-  .slot .spots strong { color: #fff; font-family: var(--font-head); }
-  .slot .spots--full { color: #e08079; font-family: var(--font-head); font-weight: 600;
-    text-transform: uppercase; letter-spacing: .1em; }
-  /* Sold-out slot: visibly disabled */
-  .slot.is-full { opacity: .55; }
-  .slot.is-full .time { color: #8f978c; }
 
   .related { border-top: 1px solid #2a3a36; }
  .related .wrap { max-width: 760px; }
@@ -307,27 +294,14 @@
           <span class="badge">12 pladser pr. hold</span>
           <p class="lead">TRX og funktionel træning lige ved vandet — styrke, puls, balance og teknik. Grundig opvarmning og afsluttende afspænding. Altid høj kvalitet og godt humør.</p>
         </header>
-        <!-- Capacity numbers below are STATIC MOCK values (non-functional). -->
         <div class="slots">
           <div class="slot">
             <div class="day">Mandag</div>
             <div class="time">17.30–18.30</div>
-            <div class="capacity">
-              <div class="cap-bar" role="img" aria-label="2 af 12 pladser tilbage">
-                <span class="cap-fill cap-fill--low" style="width:83%"></span>
-              </div>
-              <div class="spots"><strong>2</strong> af 12 pladser tilbage</div>
-            </div>
           </div>
-          <div class="slot is-full" aria-disabled="true">
+          <div class="slot">
             <div class="day">Lørdag</div>
             <div class="time">10.00–11.00</div>
-            <div class="capacity">
-              <div class="cap-bar" role="img" aria-label="Fuldt booket">
-                <span class="cap-fill cap-fill--full" style="width:100%"></span>
-              </div>
-              <div class="spots spots--full">FULDT BOOKET</div>
-            </div>
           </div>
         </div>
       </article>
@@ -379,8 +353,8 @@
             <select id="su-hold" name="hold">
               <option value="" selected>Vælg et hold…</option>
               <optgroup label="Udendørs TRX">
-                <option value="ma-1730">Mandag 17.30–18.30 — 2 pladser tilbage</option>
-                <option value="lo-1000" disabled>Lørdag 10.00–11.00 — FULDT BOOKET</option>
+                <option value="ma-1730">Mandag 17.30–18.30</option>
+                <option value="lo-1000">Lørdag 10.00–11.00</option>
               </optgroup>
             </select>
           </div>
