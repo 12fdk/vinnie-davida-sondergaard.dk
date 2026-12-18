@@ -47,8 +47,10 @@
     font-size: 14px; color: var(--c-sage); margin-bottom: 22px;
   }
   header.hero h1 {
-    font-size: clamp(30px, 5vw, 52px); font-weight: 500; max-width: 16ch; margin: 0 auto .4em;
+    font-size: clamp(30px, 5vw, 52px); font-weight: 500; margin: 0 auto .4em;
   }
+  /* Each sentence stays whole: one line if it fits, else a break between the sentences. */
+  header.hero h1 span { display: inline-block; white-space: nowrap; }
   header.hero p { max-width: 56ch; margin: 0 auto; color: #cdd4cf; font-size: 17px; }
 
   /* Four equal focus tiles in a row (wraps to 2-up, then 1-up on smaller screens). */
@@ -306,7 +308,7 @@
 <body>
   <header class="hero">
     <div class="brand">Vinnie Davida Søndergaard</div>
-    <h1>Hele mennesket. Hele potentialet.</h1>
+    <h1><span>Hele mennesket.</span> <span>Hele potentialet.</span></h1>
     <p>Jeg er drevet af at udvikle mennesker gennem en ærlig, faglig og helhedsorienteret tilgang, der vægter balancen mellem performance, trivsel og sundhed – både fysisk og mentalt.</p>
   </header>
 
