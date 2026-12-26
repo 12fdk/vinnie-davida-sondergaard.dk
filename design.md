@@ -40,7 +40,7 @@ different in tone, while all three stay recognisably part of the same brand
 ### 2.2 Workout — Outdoor training
 - **Purpose:** Outdoor workouts with **signup**. Currently primarily **TRX**, but may expand to more formats in the future — keep the structure open/extensible.
 - **Tone:** Energetic, dynamic, motivating, outdoorsy, raw. Movement and momentum.
-- **Primary action:** `Tilmeld dig nu` → class signup. Show the schedule and remaining spots (**12 pladser pr. hold**).
+- **Primary action:** `Tilmeld dig nu` → EasyMe booking. Show the schedule and remaining spots (**12 pladser pr. hold**).
 - **Suggested palette emphasis:** bold & high-contrast — strong sage/olive `#b8c0a6`, near-black `#080d12` / dark slate `#2c3f46`, punchy.
 - **Suggested type feel:** Oswald, bold and uppercase, condensed and punchy for headlines.
 - **Imagery:** outdoor/by-the-water action shots, `split-trx.jpg`, training in motion.

@@ -93,18 +93,7 @@
  .signup { text-align: center; background: #1f2d29; }
   .signup h2 { font-size: clamp(30px,5vw,52px); }
   .signup p { color:#c3c9bd; max-width: 46ch; margin: 0 auto 30px; font-size: 17px; }
-  /* Signup form: constrain width, left-align fields within the centered section */
-  .signup .signup-form { max-width: 620px; margin: 0 auto; text-align: left; }
-  .signup .signup-form .signup-submit { justify-self: start; margin-top: 6px; }
-  .signup select { color: var(--field-fg); }
-  /* Static confirmation/success panel (toggled visual-only) */
-  .signup-success { max-width: 620px; margin: 0 auto; padding: 40px 30px;
-    background: #1f2d29; border: 1px solid var(--c-sage); border-radius: 8px; text-align: center; }
-  .signup-success-mark { width: 56px; height: 56px; margin: 0 auto 18px; border-radius: 999px;
-    display: grid; place-items: center; background: var(--c-sage); color: var(--c-near-black);
-    font-family: var(--font-head); font-weight: 700; font-size: 30px; line-height: 1; }
-  .signup-success h3 { font-size: clamp(22px,3vw,30px); margin-bottom: 12px; }
-  .signup-success p { margin-bottom: 26px; }
+  .signup .actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
 
   /* Workout tone: dark, bold top-nav over the hero; dark green footer */
   .site-nav { --nav-bg: rgba(23,35,32,.55); --nav-fg: #fff; --nav-border: rgba(255,255,255,.12); --nav-accent: var(--c-sage); }
@@ -143,6 +132,7 @@
         "@type": "Offer",
         "url": "https://vinnie-davida-sondergaard.dk/workout/#signup",
         "availability": "https://schema.org/LimitedAvailability",
+        "price": "250",
         "priceCurrency": "DKK",
         "eligibleQuantity": {
           "@type": "QuantitativeValue",
@@ -296,7 +286,7 @@
         </header>
         <div class="slots">
           <div class="slot">
-            <div class="day">Mandag</div>
+            <div class="day">Tirsdag</div>
             <div class="time">17.30–18.30</div>
           </div>
           <div class="slot">
@@ -322,56 +312,14 @@
     </div>
   </section>
 
-  <!-- ========================================================================
-       SIGNUP — NON-FUNCTIONAL MOCK. The form does not submit anywhere; the
-       "Tilmeld dig nu" button is type=button and only toggles a static
-       confirmation panel via signup.js (visual demo only, no backend).
-       ===================================================================== -->
+  <!-- SIGNUP — books in EasyMe (calendar 2939). The href is the fallback when the EasyMe script does not load. -->
   <section class="section signup" id="signup">
     <div class="wrap">
       <h2>Sikr dig en plads</h2>
-      <p>Der er kun 12 pladser på hvert hold. Skriv dig op, så vender jeg tilbage med det hele.</p>
-
-      <form class="form signup-form reveal" id="signup-form" novalidate>
-        <div class="form-row">
-          <div class="field">
-            <label for="su-navn">Navn</label>
-            <input id="su-navn" name="navn" type="text" placeholder="Dit fulde navn" autocomplete="name">
-          </div>
-          <div class="field">
-            <label for="su-email">Email</label>
-            <input id="su-email" name="email" type="email" placeholder="dig@email.dk" autocomplete="email">
-          </div>
-        </div>
-        <div class="form-row">
-          <div class="field">
-            <label for="su-tlf">Telefon</label>
-            <input id="su-tlf" name="telefon" type="tel" placeholder="+45 12 34 56 78" autocomplete="tel">
-          </div>
-          <div class="field">
-            <label for="su-hold">Vælg hold / tid</label>
-            <select id="su-hold" name="hold">
-              <option value="" selected>Vælg et hold…</option>
-              <optgroup label="Udendørs TRX">
-                <option value="ma-1730">Mandag 17.30–18.30</option>
-                <option value="lo-1000">Lørdag 10.00–11.00</option>
-              </optgroup>
-            </select>
-          </div>
-        </div>
-        <div class="field">
-          <label for="su-besked">Besked</label>
-          <textarea id="su-besked" name="besked" placeholder="Har du spørgsmål, skader eller særlige ønsker? Skriv det her."></textarea>
-        </div>
-        <button class="btn signup-submit" type="button" id="signup-submit">Tilmeld dig nu</button>
-      </form>
-
-      <!-- Static confirmation/success state — hidden until the button toggles it. -->
-      <div class="signup-success" id="signup-success" hidden>
-        <div class="signup-success-mark" aria-hidden="true">✓</div>
-        <h3>Tak for din tilmelding — du er på holdet!</h3>
-        <p>Vi har modtaget din tilmelding og vender tilbage med en bekræftelse på mail. Vi ses under åben himmel.</p>
-        <button class="btn ghost" type="button" id="signup-reset">Tilmeld endnu en</button>
+      <p>Der er kun 12 pladser på hvert hold. Tryk på “Book træning”, og vælg “Udendørs TRX hold” tirsdag eller lørdag under ydelse. Har du et klippekort, bruger du koden, når du booker.</p>
+      <div class="actions">
+        <a class="btn" href="mailto:vinnie@davida-sondergaard.dk?subject=Booking%20af%20TRX" data-easyme-widget="http://easyme/calendar?id=2939">Book træning</a>
+        <a class="btn ghost" href="klippekort-og-abonnement/">Køb klippekort eller abonnement</a>
       </div>
     </div>
   </section>
@@ -410,8 +358,8 @@
   </footer>
   <script src="../assets/js/nav.js" defer></script>
   <script src="../assets/js/reveal.js" defer></script>
-  <!-- Visual-only signup toggle (non-functional mock) — see assets/js/signup.js. -->
-  <script src="../assets/js/signup.js" defer></script>
+  <!-- EasyMe: one loader for every widget; the data-easyme-widget value on each button picks what opens. -->
+  <script id="easyme-connect-xnlIBLWxXfGY0F4dfIrs" src="https://widget.easyme.com/v4/connect.js" async></script>
   <script src="../assets/js/cookie.js" data-path-prefix="../" defer></script>
 </body>
 </html>
