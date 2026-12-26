@@ -59,6 +59,11 @@
   .option dl { display: grid; gap: 12px; margin: 0; }
   .option dt { font-family: var(--font-head); text-transform: uppercase; letter-spacing: .08em; font-size: 13px; color: #fff; }
   .option dd { margin: 2px 0 0; color: #c3c9bd; font-size: 16px; }
+  .buy { list-style: none; margin: 24px 0 0; padding: 0; }
+  .buy li { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 14px 0; border-top: 1px solid #2c3f46; color: #c3c9bd; }
+  .buy strong { display: block; font-family: var(--font-head); font-size: 20px; color: #fff; }
+  .buy .btn { flex: none; }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   @media (max-width: 760px){ .compare { grid-template-columns: 1fr; } }
 
   .gift { background: #1f2d29; }
@@ -81,7 +86,7 @@
   .site-footer { --foot-bg: #172320; --foot-fg: #8f978c; --foot-head: #fff; --foot-link: var(--c-sage); --foot-border: #2a3a36; }
 </style>
 
-<!-- Structured data: prices are unknown, so the offers carry no price. -->
+<!-- Structured data: prices come from EasyMe (the source of truth). -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -120,19 +125,97 @@
       "itemListElement": [
         {
           "@type": "Offer",
-          "name": "Klippekort til udendørs TRX",
-          "description": "Fleksibelt klippekort: vælg selv, hvilke hold du deltager i. Kan også gives som gavekort.",
+          "name": "Klippekort til udendørs TRX, 1 klip",
+          "price": "250",
+          "priceCurrency": "DKK",
           "url": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#klippekort",
-          "itemOffered": { "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx" },
-          "seller": { "@id": "https://vinnie-davida-sondergaard.dk/#person" }
+          "itemOffered": {
+            "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx"
+          },
+          "seller": {
+            "@id": "https://vinnie-davida-sondergaard.dk/#person"
+          }
         },
         {
           "@type": "Offer",
-          "name": "Abonnement til udendørs TRX",
-          "description": "Fast træningsrytme på de ugentlige hold ved vandet i København.",
+          "name": "Klippekort til udendørs TRX, 5 klip",
+          "price": "1100",
+          "priceCurrency": "DKK",
+          "url": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#klippekort",
+          "itemOffered": {
+            "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx"
+          },
+          "seller": {
+            "@id": "https://vinnie-davida-sondergaard.dk/#person"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Klippekort til udendørs TRX, 10 klip",
+          "price": "2000",
+          "priceCurrency": "DKK",
+          "url": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#klippekort",
+          "itemOffered": {
+            "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx"
+          },
+          "seller": {
+            "@id": "https://vinnie-davida-sondergaard.dk/#person"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Klippekort til udendørs TRX, 20 klip",
+          "price": "3400",
+          "priceCurrency": "DKK",
+          "url": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#klippekort",
+          "itemOffered": {
+            "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx"
+          },
+          "seller": {
+            "@id": "https://vinnie-davida-sondergaard.dk/#person"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Abonnement til udendørs TRX, 1 træning om ugen",
+          "price": "645",
+          "priceCurrency": "DKK",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "645",
+            "priceCurrency": "DKK",
+            "valueAddedTaxIncluded": true,
+            "billingDuration": 1,
+            "unitCode": "MON"
+          },
           "url": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#abonnement",
-          "itemOffered": { "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx" },
-          "seller": { "@id": "https://vinnie-davida-sondergaard.dk/#person" }
+          "itemOffered": {
+            "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx"
+          },
+          "seller": {
+            "@id": "https://vinnie-davida-sondergaard.dk/#person"
+          }
+        },
+        {
+          "@type": "Offer",
+          "name": "Abonnement til udendørs TRX, 2 træninger om ugen",
+          "price": "995",
+          "priceCurrency": "DKK",
+          "priceSpecification": {
+            "@type": "UnitPriceSpecification",
+            "price": "995",
+            "priceCurrency": "DKK",
+            "valueAddedTaxIncluded": true,
+            "billingDuration": 1,
+            "unitCode": "MON"
+          },
+          "url": "https://vinnie-davida-sondergaard.dk/workout/klippekort-og-abonnement/#abonnement",
+          "itemOffered": {
+            "@id": "https://vinnie-davida-sondergaard.dk/workout/#trx"
+          },
+          "seller": {
+            "@id": "https://vinnie-davida-sondergaard.dk/#person"
+          }
         }
       ]
     },
@@ -166,22 +249,22 @@
         {
           "@type": "Question",
           "name": "Hvad koster et klippekort eller et abonnement?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Kontakt mig for aktuelle priser. Ring på +45 25 61 60 00 eller skriv til vinnie@davida-sondergaard.dk, så får du de gældende priser og muligheder." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Klippekort koster 250 kr. for 1 klip, 1.100 kr. for 5 klip, 2.000 kr. for 10 klip og 3.400 kr. for 20 klip. Abonnement koster 645 kr. pr. måned for 1 træning om ugen og 995 kr. pr. måned for 2 træninger om ugen. Erhverv betaler samme pris plus moms." }
         },
         {
           "@type": "Question",
           "name": "Kan jeg bruge mit klippekort på alle hold?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Klippekortet er lavet til fleksibilitet: du vælger selv mellem holdene mandag kl. 17.30–18.30 og lørdag kl. 10.00–11.00, så længe der er ledige pladser. Der er maks 12 pladser pr. hold." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Klippekortet er lavet til fleksibilitet: du vælger selv mellem holdene tirsdag kl. 17.30–18.30 og lørdag kl. 10.00–11.00, så længe der er ledige pladser. Der er maks 12 pladser pr. hold." }
         },
         {
           "@type": "Question",
           "name": "Kan jeg give et klippekort i gave?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Ja. Et klippekort kan gives som gavekort, for eksempel til jul eller fødselsdag. Skriv eller ring, så finder vi den rigtige gave sammen." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Ja. Et klippekort kan gives som gavekort, for eksempel til jul eller fødselsdag. Du køber det online og får tilsendt en kode, som skal bruges, når klippekortet indløses." }
         },
         {
           "@type": "Question",
           "name": "Hvordan køber jeg et klippekort eller et abonnement?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Udfyld tilmeldingen på workout-siden og skriv i beskeden, om du ønsker klippekort, abonnement eller et gavekort. Du kan også ringe på +45 25 61 60 00 eller skrive til vinnie@davida-sondergaard.dk." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Vælg klippekort eller abonnement her på siden, og betal online i EasyMe. Har du spørgsmål, kan du ringe på +45 25 61 60 00 eller skrive til vinnie@davida-sondergaard.dk." }
         },
         {
           "@type": "Question",
@@ -250,16 +333,20 @@
             <dt>Sådan fungerer det</dt>
             <dd>Du bruger et klip, hver gang du træner, og vælger selv hold fra uge til uge.</dd>
             <dt>Hold</dt>
-            <dd>Mandag 17.30–18.30 eller lørdag 10.00–11.00 — efter ledige pladser.</dd>
-            <dt>Antal klip og gyldighed</dt>
-            <!-- TODO(vinnie): antal klip pr. kort og hvor længe kortet er gyldigt -->
-            <dd>Kontakt mig for de aktuelle muligheder.</dd>
-            <dt>Pris</dt>
-            <!-- TODO(vinnie): pris(er) for klippekort -->
-            <dd>Kontakt mig for aktuelle priser.</dd>
+            <dd>Tirsdag 17.30–18.30 eller lørdag 10.00–11.00 — efter ledige pladser.</dd>
+            <dt>Gyldighed</dt>
+            <dd>Udløbsdatoen fremgår af din købsbekræftelse. Kortet fornyes ikke automatisk.</dd>
+            <dt>Afbud</dt>
+            <dd>Meld afbud senest 5 timer før træningen, så beholder du dit klip.</dd>
             <dt>Passer til dig, der</dt>
             <dd>har en skiftende hverdag, vil prøve træningen af, eller skal give træning i gave.</dd>
           </dl>
+          <ul class="buy">
+            <li><span>1 klip<strong>250 kr.</strong></span><a class="btn" href="mailto:vinnie@davida-sondergaard.dk?subject=Klippekort%20med%201%20klip" data-easyme-widget="http://easyme/coupon?id=15639">Køb<span class="sr"> klippekort med 1 klip</span></a></li>
+            <li><span>5 klip<strong>1.100 kr.</strong></span><a class="btn" href="mailto:vinnie@davida-sondergaard.dk?subject=Klippekort%20med%205%20klip" data-easyme-widget="http://easyme/coupon?id=15638">Køb<span class="sr"> klippekort med 5 klip</span></a></li>
+            <li><span>10 klip<strong>2.000 kr.</strong></span><a class="btn" href="mailto:vinnie@davida-sondergaard.dk?subject=Klippekort%20med%2010%20klip" data-easyme-widget="http://easyme/coupon?id=15640">Køb<span class="sr"> klippekort med 10 klip</span></a></li>
+            <li><span>20 klip<strong>3.400 kr.</strong></span><a class="btn" href="mailto:vinnie@davida-sondergaard.dk?subject=Klippekort%20med%2020%20klip" data-easyme-widget="http://easyme/coupon?id=15641">Køb<span class="sr"> klippekort med 20 klip</span></a></li>
+          </ul>
         </article>
 
         <article class="option" id="abonnement">
@@ -269,16 +356,20 @@
             <dt>Sådan fungerer det</dt>
             <dd>Du træner fast og bygger en vane, hvor træningen bare er en del af ugen.</dd>
             <dt>Hold</dt>
-            <dd>De faste ugentlige hold ved vandet.</dd>
+            <dd>Én fast træning om ugen (tirsdag eller lørdag) eller begge ugens hold.</dd>
+            <dt>Betaling</dt>
+            <dd>Trækkes automatisk på dit betalingskort hver måned. Intet oprettelsesgebyr.</dd>
             <dt>Binding og opsigelse</dt>
-            <!-- TODO(vinnie): bindingsperiode, opsigelsesvarsel og hvor mange gange pr. uge abonnementet dækker -->
-            <dd>Kontakt mig for de aktuelle vilkår.</dd>
-            <dt>Pris</dt>
-            <!-- TODO(vinnie): pris for abonnement (pr. måned eller periode) -->
-            <dd>Kontakt mig for aktuelle priser.</dd>
+            <dd>Ingen bindingsperiode. Du kan opsige med én måneds varsel til udgangen af en måned.</dd>
             <dt>Passer til dig, der</dt>
             <dd>vil have kontinuitet, mærke fremgang over tid og gerne vil have, at det er besluttet på forhånd.</dd>
           </dl>
+          <ul class="buy">
+            <li><span>1 træning om ugen<strong>645 kr. pr. måned</strong></span><a class="btn" href="mailto:vinnie@davida-sondergaard.dk?subject=Abonnement%2C%201%20om%20ugen" data-easyme-widget="http://easyme/subscription?id=82315">Tilmeld<span class="sr"> abonnement, 1 træning om ugen</span></a></li>
+            <li><span>2 træninger om ugen<strong>995 kr. pr. måned</strong></span><a class="btn" href="mailto:vinnie@davida-sondergaard.dk?subject=Abonnement%2C%202%20om%20ugen" data-easyme-widget="http://easyme/subscription?id=82316">Tilmeld<span class="sr"> abonnement, 2 træninger om ugen</span></a></li>
+            <li><span>Erhverv, 1 træning om ugen<strong>645 kr. pr. måned + moms</strong></span><a class="btn ghost" href="mailto:vinnie@davida-sondergaard.dk?subject=Erhvervsabonnement%2C%201%20om%20ugen" data-easyme-widget="http://easyme/subscription?id=82317">Tilmeld<span class="sr"> erhvervsabonnement, 1 træning om ugen</span></a></li>
+            <li><span>Erhverv, 2 træninger om ugen<strong>995 kr. pr. måned + moms</strong></span><a class="btn ghost" href="mailto:vinnie@davida-sondergaard.dk?subject=Erhvervsabonnement%2C%202%20om%20ugen" data-easyme-widget="http://easyme/subscription?id=82318">Tilmeld<span class="sr"> erhvervsabonnement, 2 træninger om ugen</span></a></li>
+          </ul>
         </article>
       </div>
     </div>
@@ -290,7 +381,7 @@
       <p>Mit ærlige råd: vælg den form, du rent faktisk kan holde fast i. Den bedste træning er den, du møder op til.</p>
       <ul>
         <li><strong>Vælg klippekort</strong>, hvis du ikke kan love dig selv en fast dag, eller hvis du vil mærke stemningen på holdet, før du binder dig til en rytme.</li>
-        <li><strong>Vælg abonnement</strong>, hvis du ved, at du trives med struktur. En fast aftale med dig selv gør det lettere at komme ud af døren — også en mørk mandag aften kl. 17.30.</li>
+        <li><strong>Vælg abonnement</strong>, hvis du ved, at du trives med struktur. En fast aftale med dig selv gør det lettere at komme ud af døren — også en mørk tirsdag aften kl. 17.30.</li>
       </ul>
       <p>Er du ny med TRX, så læs <a href="../hvad-er-trx/">hvad TRX er</a> og mine tips til at komme godt i gang i <a href="../trx-for-begyndere/">TRX for begyndere</a>. Vil du træne lidt hjemme mellem holdene, finder du inspiration i <a href="../trx-oevelser/">TRX-øvelser</a>.</p>
     </div>
@@ -303,8 +394,8 @@
         <h2>Giv et klippekort i gave</h2>
         <p>Leder du efter en gave til en, der træner — eller til en, der gerne vil i gang? Et klippekort er en gave, der bliver brugt. I stedet for en ting, der havner i skuffen, giver du timer under åben himmel, frisk luft og et hold, der trækker én med.</p>
         <p>Klippekortet passer fint som julegave, fødselsdagsgave eller en tak til en kollega, ven eller partner. Modtageren vælger selv sine hold, så gaven passer ind i deres hverdag og ikke din.</p>
-        <!-- TODO(vinnie): hvordan gavekortet leveres (pdf, print, kort) og om det kan gives med et beløb eller et antal klip -->
-        <p>Skriv eller ring, så finder vi den rigtige gave sammen.</p>
+        <p>Du køber klippekortet online og får tilsendt en kode efter betaling. Koden skal bruges, når klippekortet indløses.</p>
+        <p><a class="btn" href="#klippekort">Køb et klippekort</a></p>
       </div>
       <figure>
         <img src="../../assets/images/workout-udendoers-2.webp"
@@ -319,14 +410,12 @@
   <section class="section">
     <div class="wrap prose">
       <h2>Sådan køber du</h2>
-      <!-- TODO(vinnie): bekræft købsflowet (betaling, MobilePay, faktura) — i dag sker det via tilmelding/kontakt -->
-      <p>Lige nu klarer vi det personligt. Det tager to minutter:</p>
       <ul>
-        <li>Udfyld <a href="../#signup">tilmeldingen på workout-siden</a> og skriv i beskeden, om du vil have klippekort, abonnement eller et gavekort.</li>
-        <li>Eller ring på <a href="tel:+4525616000">+45 25 61 60 00</a>.</li>
-        <li>Eller skriv til <a href="mailto:vinnie@davida-sondergaard.dk">vinnie@davida-sondergaard.dk</a>.</li>
+        <li>Vælg <a href="#klippekort">klippekort</a> eller <a href="#abonnement">abonnement</a> ovenfor, og betal online i EasyMe.</li>
+        <li><a href="../#signup">Book din træning</a>, og brug koden til dit klippekort.</li>
+        <li>Har du spørgsmål, så ring på <a href="tel:+4525616000">+45 25 61 60 00</a> eller skriv til <a href="mailto:vinnie@davida-sondergaard.dk">vinnie@davida-sondergaard.dk</a>.</li>
       </ul>
-      <p>Så vender jeg tilbage med priser, vilkår og det praktiske. Træner du gerne om vinteren, så læs også om <a href="../udendoers-traening-om-vinteren/">udendørs træning om vinteren</a>.</p>
+      <p>Træner du gerne om vinteren, så læs også om <a href="../udendoers-traening-om-vinteren/">udendørs træning om vinteren</a>.</p>
     </div>
   </section>
 
@@ -335,20 +424,19 @@
       <h2>Ofte stillede spørgsmål</h2>
       <details>
         <summary>Hvad koster et klippekort eller et abonnement?</summary>
-        <!-- TODO(vinnie): indsæt priser her og i FAQPage-schemaet, når de er klar -->
-        <p>Kontakt mig for aktuelle priser. Ring på +45 25 61 60 00 eller skriv til vinnie@davida-sondergaard.dk, så får du de gældende priser og muligheder.</p>
+        <p>Klippekort koster 250 kr. for 1 klip, 1.100 kr. for 5 klip, 2.000 kr. for 10 klip og 3.400 kr. for 20 klip. Abonnement koster 645 kr. pr. måned for 1 træning om ugen og 995 kr. pr. måned for 2 træninger om ugen. Erhverv betaler samme pris plus moms.</p>
       </details>
       <details>
         <summary>Kan jeg bruge mit klippekort på alle hold?</summary>
-        <p>Klippekortet er lavet til fleksibilitet: du vælger selv mellem holdene mandag kl. 17.30–18.30 og lørdag kl. 10.00–11.00, så længe der er ledige pladser. Der er maks 12 pladser pr. hold.</p>
+        <p>Klippekortet er lavet til fleksibilitet: du vælger selv mellem holdene tirsdag kl. 17.30–18.30 og lørdag kl. 10.00–11.00, så længe der er ledige pladser. Der er maks 12 pladser pr. hold.</p>
       </details>
       <details>
         <summary>Kan jeg give et klippekort i gave?</summary>
-        <p>Ja. Et klippekort kan gives som gavekort, for eksempel til jul eller fødselsdag. Skriv eller ring, så finder vi den rigtige gave sammen.</p>
+        <p>Ja. Et klippekort kan gives som gavekort, for eksempel til jul eller fødselsdag. Du køber det online og får tilsendt en kode, som skal bruges, når klippekortet indløses.</p>
       </details>
       <details>
         <summary>Hvordan køber jeg et klippekort eller et abonnement?</summary>
-        <p>Udfyld tilmeldingen på workout-siden og skriv i beskeden, om du ønsker klippekort, abonnement eller et gavekort. Du kan også ringe på +45 25 61 60 00 eller skrive til vinnie@davida-sondergaard.dk.</p>
+        <p>Vælg klippekort eller abonnement her på siden, og betal online i EasyMe. Har du spørgsmål, kan du ringe på +45 25 61 60 00 eller skrive til vinnie@davida-sondergaard.dk.</p>
       </details>
       <details>
         <summary>Kan jeg skifte fra klippekort til abonnement?</summary>
@@ -361,7 +449,7 @@
   <section class="section cta">
     <div class="wrap">
       <h2>Klar til at træne ved vandet?</h2>
-      <p>Der er kun 12 pladser på hvert hold. Skriv dig op, så finder vi ud af, om klippekort eller abonnement passer bedst til dig.</p>
+      <p>Der er kun 12 pladser på hvert hold. Køb et klippekort eller et abonnement, og book din plads.</p>
       <div class="actions">
         <a class="btn" href="../#signup">Tilmeld dig et hold</a>
         <a class="btn ghost" href="../">Se holdene</a>
@@ -402,6 +490,8 @@
       <span class="foot-credit">Bygget af <a href="https://www.12f.dk/" target="_blank" rel="noopener">12F</a></span>
     </div>
   </footer>
+  <!-- EasyMe: one loader for every widget; the data-easyme-widget value on each button picks what opens. -->
+  <script id="easyme-connect-xnlIBLWxXfGY0F4dfIrs" src="https://widget.easyme.com/v4/connect.js" async></script>
   <script src="../../assets/js/nav.js" defer></script>
   <script src="../../assets/js/reveal.js" defer></script>
   <script src="../../assets/js/cookie.js" data-path-prefix="../../" defer></script>

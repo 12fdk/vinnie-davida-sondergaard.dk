@@ -27,20 +27,23 @@ worth knowing before you trust a form on it:
   [EZME](https://ezme.io/c/Tf/eSrT) calendar.
   `assets/js/booking-modal.js` opens it in an on-page lightbox; without JS the
   links simply open EZME in a new tab.
+- **Workout booking, klippekort and abonnement** are real. Buttons carry
+  `data-easyme-widget="http://easyme/<calendar|coupon|subscription>?id=…"`, and
+  the EasyMe loader script on the page opens the widget. The `mailto:` href is
+  the fallback. EasyMe is the source of truth for days, prices and terms; the
+  site copies are typed by hand, so update them when EasyMe changes.
 - **Contact** happens via `mailto:vinnie@davida-sondergaard.dk` links, present
   in the footer of every page.
 
-> **⚠️ Not working — these capture no leads:**
+> **⚠️ Not working — this captures no leads:**
 >
-> - The **Workout signup form** (`assets/js/signup.js`) does not submit
->   anywhere. Clicking submit just swaps the form for a static confirmation
->   panel.
 > - The **People & Performance contact/lead form** (`assets/js/contact.js`) does
->   the same.
+>   not submit anywhere. Clicking submit just swaps the form for a static
+>   confirmation panel.
 >
-> Anyone who fills these in believes they have been signed up or contacted, and
-> nothing reaches Vinnie. They need a real submission target (form service or
-> mail relay) before they can be relied on.
+> Anyone who fills it in believes they have been in contact, and nothing reaches
+> Vinnie. It needs a real submission target (form service or
+> mail relay) before it can be relied on.
 
 **Limitation:** the cookie banner (`assets/js/cookie.js`) records the visitor's
 choice in local storage but does not load or block any actual cookies.
@@ -70,7 +73,7 @@ port.
 index.html                     Landing page
 om/index.html                  About page
 klinik/index.html              Klinik sub-site (EZME booking)
-workout/index.html             Workout sub-site (signup mock)
+workout/index.html             Workout sub-site (EasyMe booking)
 people-performance/index.html  People & Performance sub-site (contact mock)
 privatlivspolitik.html         Privacy policy
 cookie-politik.html            Cookie policy
@@ -79,7 +82,6 @@ assets/css/tokens.css          Shared design tokens (colors, type, spacing)
 assets/js/nav.js               Shared top-nav / mobile menu + footer year
 assets/js/reveal.js            Scroll-reveal animations
 assets/js/booking-modal.js     Klinik EZME booking lightbox
-assets/js/signup.js            Workout signup form mock
 assets/js/contact.js           People & Performance contact form mock
 assets/js/cookie.js            Cookie consent banner
 assets/images/                 Optimised .webp page images

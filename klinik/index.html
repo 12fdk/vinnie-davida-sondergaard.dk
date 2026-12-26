@@ -207,7 +207,7 @@
       "image": "https://vinnie-davida-sondergaard.dk/assets/images/source/vinnie-davida-soendergaard-photo-martin-kaufmann-dsc-4499.jpg",
       "telephone": "+4525616000",
       "email": "vinnie@davida-sondergaard.dk",
-      "priceRange": "595–895 DKK",
+      "priceRange": "525–1550 DKK",
       "currenciesAccepted": "DKK",
       "address": {
         "@id": "https://vinnie-davida-sondergaard.dk/#address"
@@ -287,15 +287,48 @@
               },
               "serviceOutput": {
                 "@type": "Thing",
+                "name": "Behandling på 30 minutter"
+              }
+            },
+            "availability": "https://schema.org/InStock",
+            "price": "525",
+            "priceCurrency": "DKK",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "525",
+              "priceCurrency": "DKK",
+              "valueAddedTaxIncluded": true
+            },
+            "eligibleDuration": {
+              "@type": "QuantitativeValue",
+              "value": 30,
+              "unitCode": "MIN"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Fysiurgisk massage",
+              "description": "Dybdegående behandling af muskler og bindevæv, der løsner spændinger og fastlåste områder og giver mere bevægelighed og ro i kroppen.",
+              "provider": {
+                "@id": "https://vinnie-davida-sondergaard.dk/#person"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "København"
+              },
+              "serviceOutput": {
+                "@type": "Thing",
                 "name": "Behandling på 60 minutter"
               }
             },
             "availability": "https://schema.org/InStock",
-            "price": "750",
+            "price": "1050",
             "priceCurrency": "DKK",
             "priceSpecification": {
               "@type": "UnitPriceSpecification",
-              "price": "750",
+              "price": "1050",
               "priceCurrency": "DKK",
               "valueAddedTaxIncluded": true
             },
@@ -309,8 +342,8 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Kropsbehandling",
-              "description": "Helhedsorienteret behandling, der ser på hele dig og ikke kun symptomet.",
+              "name": "Fysiurgisk massage",
+              "description": "Dybdegående behandling af muskler og bindevæv, der løsner spændinger og fastlåste områder og giver mere bevægelighed og ro i kroppen.",
               "provider": {
                 "@id": "https://vinnie-davida-sondergaard.dk/#person"
               },
@@ -320,21 +353,21 @@
               },
               "serviceOutput": {
                 "@type": "Thing",
-                "name": "Behandling på 75 minutter"
+                "name": "Behandling på 90 minutter"
               }
             },
             "availability": "https://schema.org/InStock",
-            "price": "895",
+            "price": "1550",
             "priceCurrency": "DKK",
             "priceSpecification": {
               "@type": "UnitPriceSpecification",
-              "price": "895",
+              "price": "1550",
               "priceCurrency": "DKK",
               "valueAddedTaxIncluded": true
             },
             "eligibleDuration": {
               "@type": "QuantitativeValue",
-              "value": 75,
+              "value": 90,
               "unitCode": "MIN"
             }
           },
@@ -342,8 +375,8 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Restitution & stræk",
-              "description": "Målrettet genopbygning og udstrækning efter træning, belastning eller skade.",
+              "name": "Biodynamisk kranio-sakral terapi",
+              "description": "En rolig behandling med let berøring, hvor vi arbejder med kroppens egen rytme og giver plads til ro og fordybelse.",
               "provider": {
                 "@id": "https://vinnie-davida-sondergaard.dk/#person"
               },
@@ -353,21 +386,54 @@
               },
               "serviceOutput": {
                 "@type": "Thing",
-                "name": "Behandling på 45 minutter"
+                "name": "Behandling på 60 minutter"
               }
             },
             "availability": "https://schema.org/InStock",
-            "price": "595",
+            "price": "1050",
             "priceCurrency": "DKK",
             "priceSpecification": {
               "@type": "UnitPriceSpecification",
-              "price": "595",
+              "price": "1050",
               "priceCurrency": "DKK",
               "valueAddedTaxIncluded": true
             },
             "eligibleDuration": {
               "@type": "QuantitativeValue",
-              "value": 45,
+              "value": 60,
+              "unitCode": "MIN"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Biodynamisk kranio-sakral terapi",
+              "description": "En rolig behandling med let berøring, hvor vi arbejder med kroppens egen rytme og giver plads til ro og fordybelse.",
+              "provider": {
+                "@id": "https://vinnie-davida-sondergaard.dk/#person"
+              },
+              "areaServed": {
+                "@type": "City",
+                "name": "København"
+              },
+              "serviceOutput": {
+                "@type": "Thing",
+                "name": "Behandling på 90 minutter"
+              }
+            },
+            "availability": "https://schema.org/InStock",
+            "price": "1550",
+            "priceCurrency": "DKK",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "price": "1550",
+              "priceCurrency": "DKK",
+              "valueAddedTaxIncluded": true
+            },
+            "eligibleDuration": {
+              "@type": "QuantitativeValue",
+              "value": 90,
               "unitCode": "MIN"
             }
           },
@@ -491,17 +557,12 @@
         <div class="card reveal">
           <h3>Fysiurgisk massage</h3>
           <p>Dybdegående behandling af muskler og bindevæv, der løsner spændinger og fastlåste områder. Vi arbejder roligt og grundigt med de steder, hvor kroppen bærer på belastning – så du får mere bevægelighed og ro i kroppen.</p>
-          <div class="meta">60 min</div>
+          <div class="meta">30, 60 eller 90 min</div>
         </div>
         <div class="card reveal">
-          <h3>Kropsbehandling</h3>
-          <p>Jeg har altid haft en stor interesse for, hvordan kroppen fungerer – og hvordan vi i et samarbejde kan få den til at fungere endnu bedre på alle niveauer. En helhedsorienteret behandling, der ser på hele dig, ikke kun symptomet.</p>
-          <div class="meta">75 min</div>
-        </div>
-        <div class="card reveal">
-          <h3>Restitution &amp; stræk</h3>
-          <p>Målrettet genopbygning og udstrækning efter træning, belastning eller skade. Behandlingen fremskynder restitutionsprocessen, så du hurtigere er klar igen – uanset om du er i konkurrence eller blot vil have din hverdag tilbage.</p>
-          <div class="meta">45 min</div>
+          <h3>Biodynamisk kranio-sakral terapi</h3>
+          <p>En rolig behandling med let berøring, hvor vi arbejder med kroppens egen rytme og giver plads til ro og fordybelse.</p>
+          <div class="meta">60 eller 90 min</div>
         </div>
         <div class="card reveal">
           <h3>Forløb</h3>
@@ -540,22 +601,32 @@
         <div class="eyebrow">Priser</div>
         <h2>Behandlinger og varighed</h2>
       </div>
-      <!-- Placeholder prices — rediger frit her. Format: navn / varighed / pris. -->
+      <!-- Prices come from EasyMe (the source of truth). Format: navn / varighed / pris. -->
       <div class="price-list reveal">
         <div class="price-row">
           <span class="name">Fysiurgisk massage <small>Dybdegående muskelbehandling</small></span>
           <span class="dots" aria-hidden="true"></span>
-          <span class="amount">60 min · 750 kr</span>
+          <span class="amount">30 min · 525 kr</span>
         </div>
         <div class="price-row">
-          <span class="name">Kropsbehandling <small>Helhedsorienteret behandling</small></span>
+          <span class="name">Fysiurgisk massage <small>Dybdegående muskelbehandling</small></span>
           <span class="dots" aria-hidden="true"></span>
-          <span class="amount">75 min · 895 kr</span>
+          <span class="amount">60 min · 1.050 kr</span>
         </div>
         <div class="price-row">
-          <span class="name">Restitution &amp; stræk <small>Genopbygning efter belastning</small></span>
+          <span class="name">Fysiurgisk massage <small>Dybdegående muskelbehandling</small></span>
           <span class="dots" aria-hidden="true"></span>
-          <span class="amount">45 min · 595 kr</span>
+          <span class="amount">90 min · 1.550 kr</span>
+        </div>
+        <div class="price-row">
+          <span class="name">Biodynamisk kranio-sakral terapi <small>Rolig behandling med let berøring</small></span>
+          <span class="dots" aria-hidden="true"></span>
+          <span class="amount">60 min · 1.050 kr</span>
+        </div>
+        <div class="price-row">
+          <span class="name">Biodynamisk kranio-sakral terapi <small>Rolig behandling med let berøring</small></span>
+          <span class="dots" aria-hidden="true"></span>
+          <span class="amount">90 min · 1.550 kr</span>
         </div>
         <div class="price-row">
           <span class="name">Forløb <small>Skræddersyet, fx 5 behandlinger</small></span>
@@ -563,7 +634,7 @@
           <span class="amount">Efter aftale</span>
         </div>
       </div>
-      <p class="price-note">Vejledende priser. Et forløb tilrettelægges altid individuelt – kontakt mig for et tilbud.</p>
+      <p class="price-note">Et forløb tilrettelægges altid individuelt – kontakt mig for et tilbud.</p>
     </div>
   </section>
 
@@ -604,7 +675,7 @@
             <ul>
               <li>Tag gerne behageligt tøj på, eller tøj du nemt kan klæde dig af i.</li>
               <li>Kom et par minutter før din tid, så vi kan starte i ro.</li>
-              <li>Skal du afbestille eller ændre din tid, så giv besked senest dagen før.</li>
+              <li>Skal du afbestille eller ændre din tid, så giv besked senest 24 timer før. Ved senere afbud eller udeblivelse betaler du fuld pris.</li>
             </ul>
           </div>
 
