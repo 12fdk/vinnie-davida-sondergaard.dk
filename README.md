@@ -27,8 +27,11 @@ worth knowing before you trust a form on it:
   [EZME](https://ezme.io/c/Tf/eSrT) calendar.
   `assets/js/booking-modal.js` opens it in an on-page lightbox; without JS the
   links simply open EZME in a new tab.
-- **Workout booking, klippekort and abonnement** are real. Buttons carry
-  `data-easyme-widget="http://easyme/<calendar|coupon|subscription>?id=…"`, and
+- **Workout booking** is real. The "Book træning" buttons link to
+  [EZME](https://ezme.io/c/Tf/6E1a), which lists only the two TRX classes. The
+  EasyMe loader script opens the link on the page.
+- **Workout klippekort and abonnement** are real. Buttons carry
+  `data-easyme-widget="http://easyme/<coupon|subscription>?id=…"`, and
   the EasyMe loader script on the page opens the widget. The `mailto:` href is
   the fallback. EasyMe is the source of truth for days, prices and terms; the
   site copies are typed by hand, so update them when EasyMe changes.
