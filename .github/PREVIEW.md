@@ -13,25 +13,26 @@ hyphens. The exact URL is in the workflow log.
 
 ## Setup (once)
 
-- [ ] Create the Cloudflare Pages project. If the name is taken, Cloudflare may
-      assign a different `pages.dev` address; use the one it prints.
+- [x] Create the Cloudflare Pages project. If the name is taken, Cloudflare may
+      assign a different `pages.dev` address; use the one it prints. `--force` makes
+      Wrangler 4.177 create a Pages project instead of delegating to Workers.
 
   ```bash
   npx wrangler login
-  npx wrangler pages project create vinnie-preview --production-branch main
+  npx wrangler pages project create vinnie-preview --production-branch main --force
   ```
 
-- [ ] Create a Cloudflare API token: custom token, permission
+- [x] Create a Cloudflare API token: custom token, permission
       **Account > Cloudflare Pages > Edit**.
-- [ ] Add the repository secrets (each command prompts for the value):
+- [x] Add the repository secrets (each command prompts for the value):
 
   ```bash
   gh secret set CLOUDFLARE_API_TOKEN -R 12fdk/vinnie-davida-sondergaard.dk
   gh secret set CLOUDFLARE_ACCOUNT_ID -R 12fdk/vinnie-davida-sondergaard.dk
   ```
 
-- [ ] Re-run the **Deploy preview** workflow on a branch and open its URL.
-- [ ] Confirm that the preview is not indexable (expect `x-robots-tag: noindex`):
+- [x] Re-run the **Deploy preview** workflow on a branch and open its URL.
+- [x] Confirm that the preview is not indexable (expect `x-robots-tag: noindex`):
 
   ```bash
   curl -sI https://<branch>.vinnie-preview.pages.dev | grep -i x-robots-tag
