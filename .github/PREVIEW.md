@@ -57,9 +57,9 @@ For one fixed test address, keep a long-lived `test` branch:
   login in front of them.
 - Previews leave out `CNAME`, `.github` and `assets/originals`.
 
-## Suggested follow-ups (not done here)
+## Suggested follow-ups
 
-- [ ] `CLAUDE.md` calls this repo a test website and a safe sandbox, but `main`
+- [x] `CLAUDE.md` calls this repo a test website and a safe sandbox, but `main`
       is production. Correct it.
 - [ ] `pages.yml` publishes the whole repo, including 191 MB in
       `assets/originals` that no page uses. Leave that folder out of the deploy.

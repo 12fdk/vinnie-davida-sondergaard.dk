@@ -2,15 +2,18 @@
 
 ## About this repo
 
-This is a **test website** hosted on **GitHub Pages**.
+This is the **production website** https://vinnie-davida-sondergaard.dk.
+`main` deploys to it through **GitHub Pages**.
 
-It is a safe place to test different designs, layouts, and ideas — a sandbox for experimentation without affecting any production site.
+## Workflow — ALWAYS use a branch and a PR
 
-## Purpose
-
-- Try out different designs, components, and visual styles
-- Experiment freely in an isolated environment
-- Preview changes live via GitHub Pages
+- Never commit or push to `main`. It is protected and only accepts pull requests.
+- Before you change files, create a branch from an up-to-date `main` (or continue
+  on the branch of the open PR for the same task).
+- Every pushed branch gets a test site at `https://<branch>.vinnie-preview.pages.dev`.
+  Check it before the merge. Details: [`.github/PREVIEW.md`](.github/PREVIEW.md).
+- Booking buttons on test sites are live. Do not submit forms or make bookings.
+- Do not merge a PR unless the user asks for it.
 
 ## Design reference — ALWAYS USE
 
